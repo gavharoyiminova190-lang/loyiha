@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imtihon bali bashoratchisi</title>
+<style>
+  :root {
+    --bg: #f4f1ea; --card: #ffffff; --ink: #1d2330; --muted: #6b7280;
+    --accent: #2f6f5e; --accent2: #e0a63b; --line: #e5e0d5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg); color: var(--ink); line-height: 1.5;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 32px 20px 48px; }
+  h1 { font-size: 2rem; margin: 0 0 4px; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); margin: 0 0 28px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px;
+  }
+  label { display: block; font-weight: 600; margin-bottom: 6px; }
+  .row { margin-bottom: 22px; }
+  .val { float: right; font-variant-numeric: tabular-nums; color: var(--accent); font-weight: 700; }
+  input[type=range] { width: 100%; accent-color: var(--accent); }
+  .score {
+    font-size: 4rem; font-weight: 800; color: var(--accent); line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .score small { font-size: 1.2rem; color: var(--muted); font-weight: 500; }
+  .bar { height: 12px; background: var(--line); border-radius: 99px; overflow: hidden; margin: 16px 0 10px; }
+  .bar > div { height: 100%; background: linear-gradient(90deg, var(--accent2), var(--accent)); transition: width .25s; }
+  .grade { font-weight: 700; font-size: 1.1rem; }
+  .advice { color: var(--muted); margin-top: 6px; }
+  .stats { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 4px; }
+  .stat b { display: block; font-size: 1.3rem; font-variant-numeric: tabular-nums; }
+  .stat span { color: var(--muted); font-size: .85rem; }
+  h2 { font-size: 1.1rem; margin: 0 0 12px; }
+  canvas { width: 100%; height: 280px; display: block; }
+  .legend { color: var(--muted); font-size: .85rem; margin-top: 8px; }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin: 0 4px 0 10px; vertical-align: middle; }
+  footer { color: var(--muted); font-size: .85rem; margin-top: 28px; text-align: center; }
+  code { background: #efeae0; padding: 1px 6px; border-radius: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>📚 Imtihon bali bashoratchisi</h1>
+  <p class="sub">O'qish soati va darsga qatnashishni kiriting. Chiziqli regressiya modeli imtihon balingizni taxmin qiladi.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="row">
+        <label>Kuniga o'qish soati <span class="val" id="soatV">5</span></label>
+        <input type="range" id="soat" min="0" max="10" step="0.5" value="5">
+      </div>
+      <div class="row">
+        <label>Davomat (darsga qatnashish) <span class="val" id="davV">80%</span></label>
+        <input type="range" id="dav" min="30" max="100" step="1" value="80">
+      </div>
+      <div class="row" style="margin-bottom:0">
+        <label>Uyqu soati <span class="val" id="uyquV">7</span></label>
+        <input type="range" id="uyqu" min="4" max="10" step="0.5" value="7">
+      </div>
+    </div>
+
+    <div class="card">
+      <div>Bashorat qilingan ball</div>
+      <div class="score"><span id="ball">0</span><small> / 100</small></div>
+      <div class="bar"><div id="barFill" style="width:0%"></div></div>
+      <div class="grade" id="baho"></div>
+      <div class="advice" id="maslahat"></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:20px">
+    <h2>Model qanchalik aniq?</h2>
+    <div class="stats">
+      <div class="stat"><b id="mae">–</b><span>O'rtacha xato (MAE), ball</span></div>
+      <div class="stat"><b id="r2">–</b><span>R² (1 ga qanchalik yaqin bo'lsa, shuncha yaxshi)</span></div>
+      <div class="stat"><b id="nTrain">–</b><span>O'rgatish / tekshirish qatorlari</span></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:20px">
+    <h2>Haqiqiy ball va bashorat (tekshirish to'plami)</h2>
+    <canvas id="chart"></canvas>
+    <div class="legend">
+      <span class="dot" style="background:#2f6f5e"></span>O'quvchi
+      <span class="dot" style="background:#e0a63b"></span>Ideal chiziq (bashorat = haqiqiy)
+    </div>
+  </div>
+
+  <footer>Python loyihadagi <code>LinearRegression</code> modelining veb-versiyasi. Ma'lumotlar o'quv maqsadida yaratilgan.</footer>
+</div>
+
+<script>
+// ---------- 1. Ma'lumot (o'quv maqsadida sun'iy yaratilgan, har doim bir xil) ----------
+function rng(seed) { return () => (seed = (seed * 16807) % 2147483647) / 2147483647; }
+const r = rng(42);
+const gauss = () => { let u = 0; for (let i = 0; i < 6; i++) u += r(); return (u - 3) * 1.4; };
+
+const data = [];
+for (let i = 0; i < 200; i++) {
+  const soat = Math.round(r() * 20) / 2;              // 0..10
+  const dav  = Math.round(35 + r() * 65);              // 35..100
+  const uyqu = Math.round((4.5 + r() * 5) * 2) / 2;    // 4.5..9.5
+  const uyquEffekt = -1.2 * Math.pow(uyqu - 7.5, 2);   // eng yaxshisi ~7.5 soat
+  let ball = 12 + 4.6 * soat + 0.42 * dav + 1.5 * uyqu + uyquEffekt + gauss() * 4;
+  ball = Math.max(0, Math.min(100, ball));
+  data.push({ soat, dav, uyqu, ball });
+}
+
+// ---------- 2. Train / test (80 / 20) ----------
+const split = Math.floor(data.length * 0.8);
+const train = data.slice(0, split), test = data.slice(split);
+const features = d => [1, d.soat, d.dav, d.uyqu];
+
+// ---------- 3. Chiziqli regressiya (normal tenglamalar) ----------
+function fit(rows) {
+  const k = 4, A = Array.from({ length: k }, () => Array(k + 1).fill(0));
+  for (const d of rows) {
+    const x = features(d);
+    for (let i = 0; i < k; i++) {
+      for (let j = 0; j < k; j++) A[i][j] += x[i] * x[j];
+      A[i][k] += x[i] * d.ball;
+    }
+  }
+  for (let c = 0; c < k; c++) {               // Gauss usuli
+    let p = c;
+    for (let i = c + 1; i < k; i++) if (Math.abs(A[i][c]) > Math.abs(A[p][c])) p = i;
+    [A[c], A[p]] = [A[p], A[c]];
+    for (let i = 0; i < k; i++) if (i !== c) {
+      const f = A[i][c] / A[c][c];
+      for (let j = c; j <= k; j++) A[i][j] -= f * A[c][j];
+    }
+  }
+  return A.map((row, i) => row[k] / row[i]);
+}
+const w = fit(train);
+const predict = d => Math.max(0, Math.min(100, features(d).reduce((s, x, i) => s + x * w[i], 0)));
+
+// ---------- 4. Tekshirish ----------
+const preds = test.map(predict);
+const mae = test.reduce((s, d, i) => s + Math.abs(d.ball - preds[i]), 0) / test.length;
+const mean = test.reduce((s, d) => s + d.ball, 0) / test.length;
+const ssRes = test.reduce((s, d, i) => s + (d.ball - preds[i]) ** 2, 0);
+const ssTot = test.reduce((s, d) => s + (d.ball - mean) ** 2, 0);
+document.getElementById('mae').textContent = mae.toFixed(1);
+document.getElementById('r2').textContent = (1 - ssRes / ssTot).toFixed(2);
+document.getElementById('nTrain').textContent = train.length + ' / ' + test.length;
+
+// ---------- 5. ishlat() — interfeys ----------
+const $ = id => document.getElementById(id);
+function ishlat() {
+  const d = { soat: +$('soat').value, dav: +$('dav').value, uyqu: +$('uyqu').value };
+  $('soatV').textContent = d.soat;
+  $('davV').textContent = d.dav + '%';
+  $('uyquV').textContent = d.uyqu;
+  const b = predict(d);
+  $('ball').textContent = Math.round(b);
+  $('barFill').style.width = b + '%';
+
+  let baho, rang;
+  if (b >= 86) { baho = "A'lo (5) 🎉"; rang = '#2f6f5e'; }
+  else if (b >= 71) { baho = 'Yaxshi (4) 👍'; rang = '#3a7d44'; }
+  else if (b >= 56) { baho = 'Qoniqarli (3)'; rang = '#b7791f'; }
+  else { baho = 'Qoniqarsiz (2) — harakat qiling!'; rang = '#b3412e'; }
+  $('baho').textContent = baho; $('baho').style.color = rang;
+
+  const tips = [];
+  if (d.soat < 4) tips.push("o'qish vaqtini biroz ko'paytiring");
+  if (d.dav < 75) tips.push("darslarni kamroq qoldiring");
+  if (d.uyqu < 6.5) tips.push("ko'proq uxlang");
+  if (d.uyqu > 9) tips.push("uyquni biroz qisqartiring");
+  $('maslahat').textContent = tips.length
+    ? 'Maslahat: ' + tips.join(', ') + '.'
+    : "Ajoyib reja! Shu tarzda davom eting.";
+}
+['soat', 'dav', 'uyqu'].forEach(id => $(id).addEventListener('input', ishlat));
+ishlat();
+
+// ---------- 6. Grafik ----------
+function draw() {
+  const c = $('chart'), dpr = window.devicePixelRatio || 1;
+  const W = c.clientWidth, H = c.clientHeight;
+  c.width = W * dpr; c.height = H * dpr;
+  const g = c.getContext('2d'); g.scale(dpr, dpr);
+  const pad = 40, x = v => pad + (v / 100) * (W - pad - 10), y = v => H - pad - (v / 100) * (H - pad - 10);
+  g.strokeStyle = '#e5e0d5'; g.fillStyle = '#6b7280'; g.font = '12px system-ui'; g.lineWidth = 1;
+  for (let v = 0; v <= 100; v += 20) {
+    g.beginPath(); g.moveTo(x(0), y(v)); g.lineTo(x(100), y(v)); g.stroke();
+    g.fillText(v, 8, y(v) + 4); g.fillText(v, x(v) - 8, H - pad + 18);
+  }
+  g.fillText('Haqiqiy ball →', W - 110, H - 6);
+  g.save(); g.translate(12, 20); g.fillText('↑ Bashorat', 0, 0); g.restore();
+  g.strokeStyle = '#e0a63b'; g.lineWidth = 2; g.setLineDash([6, 5]);
+  g.beginPath(); g.moveTo(x(0), y(0)); g.lineTo(x(100), y(100)); g.stroke(); g.setLineDash([]);
+  g.fillStyle = 'rgba(47,111,94,0.75)';
+  test.forEach((d, i) => { g.beginPath(); g.arc(x(d.ball), y(preds[i]), 4.5, 0, Math.PI * 2); g.fill(); });
+}
+draw(); window.addEventListener('resize', draw);
+</script>
+</body>
+</html>

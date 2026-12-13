@@ -77,3 +77,12 @@ print(eng_katta)
 
 xatolar = eng_katta.to_dict("records")
 print(len(xatolar), "ta xato misol")
+
+---
+
+## 🌐 Veb-versiya
+
+`index.html` — imtihon bali bashoratchisining brauzerda ishlaydigan versiyasi.
+O'qish soati, davomat va uyqu soatini kiritasiz, chiziqli regressiya modeli esa ballni bashorat qiladi.
+
+Sayt havolasi: https://gavharoyiminova190-lang.github.io/loyiha/
