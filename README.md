@@ -80,6 +80,12 @@ print(len(xatolar), "ta xato misol")
 
 ---
 
+## 📚 ARM Kutubxona (BMI loyihasi)
+
+Universitet kutubxonasi uchun kitob qidirish va tavsiya tizimi — [`kutubxona/`](kutubxona/) papkasida.
+
+Jonli demo: https://gavharoyiminova190-lang.github.io/loyiha/kutubxona/
+
 ## 🌐 Veb-versiya
 
 `index.html` — imtihon bali bashoratchisining brauzerda ishlaydigan versiyasi.

@@ -1,0 +1,1311 @@
+[
+ {
+  "id": 1,
+  "title": "O'tkan kunlar",
+  "author": "Abdulla Qodiriy",
+  "year": 1926,
+  "cat": "uzadab",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "tarixiy",
+   "muhabbat",
+   "Toshkent",
+   "Marg'ilon",
+   "Otabek",
+   "Kumush"
+  ],
+  "desc": "O'zbek adabiyotidagi birinchi roman. XIX asr Turkistonidagi siyosiy kurashlar fonida Otabek va Kumushning fojiali muhabbati hikoya qilinadi.",
+  "copies": 3,
+  "shelf": "UZADAB-001",
+  "category": "O'zbek adabiyoti"
+ },
+ {
+  "id": 2,
+  "title": "Mehrobdan chayon",
+  "author": "Abdulla Qodiriy",
+  "year": 1929,
+  "cat": "uzadab",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "tarixiy",
+   "Qo'qon xonligi",
+   "satira",
+   "muhabbat"
+  ],
+  "desc": "Qo'qon xonligi saroyidagi ikkiyuzlamachilik va zulm fonida Anvar bilan Raʼnoning muhabbati tasvirlangan tarixiy roman.",
+  "copies": 5,
+  "shelf": "UZADAB-002",
+  "category": "O'zbek adabiyoti"
+ },
+ {
+  "id": 3,
+  "title": "Kecha va kunduz",
+  "author": "Cho'lpon",
+  "year": 1936,
+  "cat": "uzadab",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "jadid",
+   "ayol taqdiri",
+   "mustamlaka"
+  ],
+  "desc": "Zebi ismli qizning ayanchli taqdiri orqali mustamlaka davri jamiyatining illatlarini ochib beruvchi roman.",
+  "copies": 2,
+  "shelf": "UZADAB-003",
+  "category": "O'zbek adabiyoti"
+ },
+ {
+  "id": 4,
+  "title": "Sarob",
+  "author": "Abdulla Qahhor",
+  "year": 1937,
+  "cat": "uzadab",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "psixologik",
+   "ziyoli",
+   "intelligentsiya"
+  ],
+  "desc": "Hayotda yo'lini topa olmagan ziyoli Saidiyning ichki kurashlari va ma'naviy inqirozi haqidagi psixologik roman.",
+  "copies": 4,
+  "shelf": "UZADAB-004",
+  "category": "O'zbek adabiyoti"
+ },
+ {
+  "id": 5,
+  "title": "Qutlug' qon",
+  "author": "Oybek",
+  "year": 1940,
+  "cat": "uzadab",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "tarixiy",
+   "1916 qo'zg'olon",
+   "xalq"
+  ],
+  "desc": "1916-yilgi xalq qo'zg'oloni arafasidagi qishloq hayoti va Yo'lchining ijtimoiy uyg'onishi haqida roman.",
+  "copies": 1,
+  "shelf": "UZADAB-005",
+  "category": "O'zbek adabiyoti"
+ },
+ {
+  "id": 6,
+  "title": "Navoiy",
+  "author": "Oybek",
+  "year": 1944,
+  "cat": "uzadab",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "tarixiy",
+   "biografik",
+   "Alisher Navoiy",
+   "Hirot",
+   "temuriylar"
+  ],
+  "desc": "Alisher Navoiyning Hirotdagi hayoti, ijodi va davlat arbobi sifatidagi faoliyatini tasvirlovchi tarixiy-biografik roman.",
+  "copies": 3,
+  "shelf": "UZADAB-006",
+  "category": "O'zbek adabiyoti"
+ },
+ {
+  "id": 7,
+  "title": "Shum bola",
+  "author": "G'afur G'ulom",
+  "year": 1936,
+  "cat": "uzadab",
+  "lang": "uz",
+  "tags": [
+   "qissa",
+   "hajviy",
+   "bolalik",
+   "sarguzasht"
+  ],
+  "desc": "Uydan qochgan sho'x bolaning sarguzashtlari orqali eski Toshkent hayotini hazil-mutoyiba bilan ko'rsatuvchi qissa.",
+  "copies": 5,
+  "shelf": "UZADAB-007",
+  "category": "O'zbek adabiyoti"
+ },
+ {
+  "id": 8,
+  "title": "Sariq devni minib",
+  "author": "Xudoyberdi To'xtaboyev",
+  "year": 1968,
+  "cat": "uzadab",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "bolalar",
+   "sarguzasht",
+   "sehrli",
+   "hajviy"
+  ],
+  "desc": "Sehrli qalpoqcha topib olgan Hoshimjonning kulgili va ibratli sarguzashtlari haqida bolalar romani.",
+  "copies": 2,
+  "shelf": "UZADAB-008",
+  "category": "O'zbek adabiyoti"
+ },
+ {
+  "id": 9,
+  "title": "Ufq",
+  "author": "Said Ahmad",
+  "year": 1974,
+  "cat": "uzadab",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "trilogiya",
+   "urush",
+   "qishloq"
+  ],
+  "desc": "Urush va urushdan keyingi yillardagi o'zbek qishlog'i hayoti, mehnat va sadoqat haqidagi trilogiya.",
+  "copies": 4,
+  "shelf": "UZADAB-009",
+  "category": "O'zbek adabiyoti"
+ },
+ {
+  "id": 10,
+  "title": "Ulug'bek xazinasi",
+  "author": "Odil Yoqubov",
+  "year": 1973,
+  "cat": "uzadab",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "tarixiy",
+   "Ulug'bek",
+   "astronomiya",
+   "temuriylar",
+   "ilm"
+  ],
+  "desc": "Mirzo Ulug'bekning so'nggi yillari va uning ilmiy merosini saqlab qolish uchun kurash haqida tarixiy roman.",
+  "copies": 1,
+  "shelf": "UZADAB-010",
+  "category": "O'zbek adabiyoti"
+ },
+ {
+  "id": 11,
+  "title": "Diyonat",
+  "author": "Odil Yoqubov",
+  "year": 1977,
+  "cat": "uzadab",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "axloq",
+   "vijdon",
+   "jamiyat"
+  ],
+  "desc": "Vijdon, halollik va mansab orasidagi tanlov haqida zamonaviy ijtimoiy-axloqiy roman.",
+  "copies": 3,
+  "shelf": "UZADAB-011",
+  "category": "O'zbek adabiyoti"
+ },
+ {
+  "id": 12,
+  "title": "Yulduzli tunlar",
+  "author": "Pirimqul Qodirov",
+  "year": 1978,
+  "cat": "uzadab",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "tarixiy",
+   "Bobur",
+   "temuriylar"
+  ],
+  "desc": "Zahiriddin Muhammad Boburning yoshligi, kurashlari va shoirlik qismati haqida tarixiy roman.",
+  "copies": 5,
+  "shelf": "UZADAB-012",
+  "category": "O'zbek adabiyoti"
+ },
+ {
+  "id": 13,
+  "title": "Dunyoning ishlari",
+  "author": "O'tkir Hoshimov",
+  "year": 1982,
+  "cat": "uzadab",
+  "lang": "uz",
+  "tags": [
+   "qissa",
+   "ona",
+   "oila",
+   "hikoyalar"
+  ],
+  "desc": "Ona mehri va oilaviy qadriyatlar haqida ta'sirli hikoyalardan tashkil topgan qissa.",
+  "copies": 2,
+  "shelf": "UZADAB-013",
+  "category": "O'zbek adabiyoti"
+ },
+ {
+  "id": 14,
+  "title": "Ikki eshik orasi",
+  "author": "O'tkir Hoshimov",
+  "year": 1986,
+  "cat": "uzadab",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "urush",
+   "taqdir",
+   "oila"
+  ],
+  "desc": "Urush yillari va undan keyingi davrda bir necha insonning chigal taqdirlari turli hikoyachilar tilidan bayon qilinadi.",
+  "copies": 4,
+  "shelf": "UZADAB-014",
+  "category": "O'zbek adabiyoti"
+ },
+ {
+  "id": 15,
+  "title": "Otamdan qolgan dalalar",
+  "author": "Tog'ay Murod",
+  "year": 1994,
+  "cat": "uzadab",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "qishloq",
+   "paxta",
+   "dehqon"
+  ],
+  "desc": "Paxta yakkahokimligi davridagi dehqon oilasining mashaqqatli hayoti haqida roman.",
+  "copies": 1,
+  "shelf": "UZADAB-015",
+  "category": "O'zbek adabiyoti"
+ },
+ {
+  "id": 16,
+  "title": "Xamsa",
+  "author": "Alisher Navoiy",
+  "year": 1485,
+  "cat": "uzadab",
+  "lang": "uz",
+  "tags": [
+   "doston",
+   "she'riyat",
+   "mumtoz",
+   "Farhod Shirin",
+   "Layli Majnun"
+  ],
+  "desc": "Besh dostondan iborat mumtoz asar: Hayrat ul-abror, Farhod va Shirin, Layli va Majnun, Sabʼai sayyor, Saddi Iskandariy.",
+  "copies": 3,
+  "shelf": "UZADAB-016",
+  "category": "O'zbek adabiyoti"
+ },
+ {
+  "id": 17,
+  "title": "Jinoyat va jazo",
+  "author": "Fyodor Dostoyevskiy",
+  "year": 1866,
+  "cat": "jahon",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "psixologik",
+   "falsafa",
+   "vijdon",
+   "rus"
+  ],
+  "desc": "Talaba Raskolnikovning qotillikdan keyingi ichki azoblari va vijdon bilan kurashi haqida falsafiy-psixologik roman.",
+  "copies": 5,
+  "shelf": "JAHON-017",
+  "category": "Jahon adabiyoti"
+ },
+ {
+  "id": 18,
+  "title": "Urush va tinchlik",
+  "author": "Lev Tolstoy",
+  "year": 1869,
+  "cat": "jahon",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "epopeya",
+   "urush",
+   "tarixiy",
+   "rus",
+   "Napoleon"
+  ],
+  "desc": "Napoleon urushlari davrida bir necha rus oilasining taqdirini qamrab olgan epik roman.",
+  "copies": 2,
+  "shelf": "JAHON-018",
+  "category": "Jahon adabiyoti"
+ },
+ {
+  "id": 19,
+  "title": "Chol va dengiz",
+  "author": "Ernest Xeminguey",
+  "year": 1952,
+  "cat": "jahon",
+  "lang": "uz",
+  "tags": [
+   "qissa",
+   "iroda",
+   "dengiz",
+   "baliqchi"
+  ],
+  "desc": "Keksa baliqchi Santyagoning ulkan baliq bilan kurashi orqali inson irodasi va matonati ulug'langan qissa.",
+  "copies": 4,
+  "shelf": "JAHON-019",
+  "category": "Jahon adabiyoti"
+ },
+ {
+  "id": 20,
+  "title": "1984",
+  "author": "Jorj Oruell",
+  "year": 1949,
+  "cat": "jahon",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "antiutopiya",
+   "totalitarizm",
+   "nazorat"
+  ],
+  "desc": "Hamma narsani kuzatib turuvchi totalitar davlatda erkinlik va haqiqat uchun kurash haqidagi antiutopiya.",
+  "copies": 1,
+  "shelf": "JAHON-020",
+  "category": "Jahon adabiyoti"
+ },
+ {
+  "id": 21,
+  "title": "Kichkina shahzoda",
+  "author": "Antuan de Sent-Ekzyuperi",
+  "year": 1943,
+  "cat": "jahon",
+  "lang": "uz",
+  "tags": [
+   "ertak",
+   "falsafiy",
+   "do'stlik",
+   "bolalik"
+  ],
+  "desc": "Boshqa sayyoradan kelgan bola orqali do'stlik, mehr va kattalar dunyosi haqida falsafiy ertak.",
+  "copies": 3,
+  "shelf": "JAHON-021",
+  "category": "Jahon adabiyoti"
+ },
+ {
+  "id": 22,
+  "title": "Alkimyogar",
+  "author": "Paulo Koelo",
+  "year": 1988,
+  "cat": "jahon",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "orzu",
+   "sayohat",
+   "falsafiy"
+  ],
+  "desc": "Cho'pon yigit Santyagoning o'z orzusi ortidan qilgan sayohati haqidagi falsafiy-ramziy roman.",
+  "copies": 5,
+  "shelf": "JAHON-022",
+  "category": "Jahon adabiyoti"
+ },
+ {
+  "id": 23,
+  "title": "Yuz yillik tanholik",
+  "author": "Gabriel Garsia Markes",
+  "year": 1967,
+  "cat": "jahon",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "sehrli realizm",
+   "oila",
+   "Lotin Amerikasi"
+  ],
+  "desc": "Buendia oilasining yetti avlodi tarixi orqali Lotin Amerikasining sehrli realizm uslubidagi manzarasi.",
+  "copies": 2,
+  "shelf": "JAHON-023",
+  "category": "Jahon adabiyoti"
+ },
+ {
+  "id": 24,
+  "title": "Asrga tatigulik kun",
+  "author": "Chingiz Aytmatov",
+  "year": 1980,
+  "cat": "jahon",
+  "lang": "uz",
+  "tags": [
+   "roman",
+   "xotira",
+   "manqurt",
+   "dasht"
+  ],
+  "desc": "Dasht temir yo'l bekatidagi bir kun orqali xotira, ajdodlar va manqurtlik muammosi ko'tarilgan roman.",
+  "copies": 4,
+  "shelf": "JAHON-024",
+  "category": "Jahon adabiyoti"
+ },
+ {
+  "id": 25,
+  "title": "Jamila",
+  "author": "Chingiz Aytmatov",
+  "year": 1958,
+  "cat": "jahon",
+  "lang": "uz",
+  "tags": [
+   "qissa",
+   "muhabbat",
+   "qishloq",
+   "urush"
+  ],
+  "desc": "Urush yillari qirg'iz qishlog'ida Jamila va Doniyorning muhabbati haqida lirik qissa.",
+  "copies": 1,
+  "shelf": "JAHON-025",
+  "category": "Jahon adabiyoti"
+ },
+ {
+  "id": 26,
+  "title": "Master i Margarita",
+  "author": "Mixail Bulgakov",
+  "year": 1967,
+  "cat": "jahon",
+  "lang": "ru",
+  "tags": [
+   "roman",
+   "satira",
+   "tasavvuf",
+   "Moskva"
+  ],
+  "desc": "1930-yillar Moskvasiga kelgan sirli Voland va Master bilan Margaritaning muhabbati haqidagi satirik-falsafiy roman.",
+  "copies": 3,
+  "shelf": "JAHON-026",
+  "category": "Jahon adabiyoti"
+ },
+ {
+  "id": 27,
+  "title": "Clean Code",
+  "author": "Robert C. Martin",
+  "year": 2008,
+  "cat": "dastur",
+  "lang": "en",
+  "tags": [
+   "toza kod",
+   "refaktoring",
+   "dasturiy injiniring",
+   "sifat"
+  ],
+  "desc": "O'qilishi oson, qo'llab-quvvatlanadigan kod yozish tamoyillari: nomlash, funksiyalar, testlar va refaktoring.",
+  "copies": 5,
+  "shelf": "DASTUR-027",
+  "category": "Dasturlash"
+ },
+ {
+  "id": 28,
+  "title": "The Pragmatic Programmer",
+  "author": "Andrew Hunt, David Thomas",
+  "year": 1999,
+  "cat": "dastur",
+  "lang": "en",
+  "tags": [
+   "dasturiy injiniring",
+   "kasb",
+   "amaliyot"
+  ],
+  "desc": "Professional dasturchining fikrlash tarzi, amaliy odatlari va kasbiy o'sish bo'yicha maslahatlar to'plami.",
+  "copies": 2,
+  "shelf": "DASTUR-028",
+  "category": "Dasturlash"
+ },
+ {
+  "id": 29,
+  "title": "Introduction to Algorithms",
+  "author": "Thomas H. Cormen va boshq.",
+  "year": 1990,
+  "cat": "dastur",
+  "lang": "en",
+  "tags": [
+   "algoritm",
+   "ma'lumotlar tuzilmasi",
+   "graf",
+   "saralash",
+   "murakkablik"
+  ],
+  "desc": "Algoritmlar va ma'lumotlar tuzilmalari bo'yicha fundamental darslik: saralash, graflar, dinamik dasturlash, murakkablik.",
+  "copies": 4,
+  "shelf": "DASTUR-029",
+  "category": "Dasturlash"
+ },
+ {
+  "id": 30,
+  "title": "Grokking Algorithms",
+  "author": "Aditya Bhargava",
+  "year": 2016,
+  "cat": "dastur",
+  "lang": "en",
+  "tags": [
+   "algoritm",
+   "boshlang'ich",
+   "rasmli",
+   "qidiruv",
+   "rekursiya"
+  ],
+  "desc": "Algoritmlarni rasmlar va oddiy misollar orqali tushuntiruvchi boshlang'ich darajadagi kitob.",
+  "copies": 1,
+  "shelf": "DASTUR-030",
+  "category": "Dasturlash"
+ },
+ {
+  "id": 31,
+  "title": "Design Patterns",
+  "author": "Erich Gamma va boshq.",
+  "year": 1994,
+  "cat": "dastur",
+  "lang": "en",
+  "tags": [
+   "loyihalash",
+   "patternlar",
+   "OOP",
+   "arxitektura"
+  ],
+  "desc": "Obyektga yo'naltirilgan dasturlashdagi 23 ta klassik loyihalash shablonini tavsiflovchi kitob.",
+  "copies": 3,
+  "shelf": "DASTUR-031",
+  "category": "Dasturlash"
+ },
+ {
+  "id": 32,
+  "title": "Structure and Interpretation of Computer Programs",
+  "author": "Harold Abelson, Gerald J. Sussman",
+  "year": 1985,
+  "cat": "dastur",
+  "lang": "en",
+  "tags": [
+   "dasturlash",
+   "nazariya",
+   "funksional",
+   "abstraksiya"
+  ],
+  "desc": "Abstraksiya, rekursiya va interpretatorlar orqali dasturlashning chuqur tamoyillarini o'rgatuvchi klassik darslik.",
+  "copies": 5,
+  "shelf": "DASTUR-032",
+  "category": "Dasturlash"
+ },
+ {
+  "id": 33,
+  "title": "Code Complete",
+  "author": "Steve McConnell",
+  "year": 1993,
+  "cat": "dastur",
+  "lang": "en",
+  "tags": [
+   "dasturiy injiniring",
+   "kod qurish",
+   "sifat"
+  ],
+  "desc": "Dasturiy ta'minotni qurish bosqichi bo'yicha keng qamrovli qo'llanma: loyihalash, kodlash, sinash va sifat.",
+  "copies": 2,
+  "shelf": "DASTUR-033",
+  "category": "Dasturlash"
+ },
+ {
+  "id": 34,
+  "title": "Eloquent JavaScript",
+  "author": "Marijn Haverbeke",
+  "year": 2011,
+  "cat": "dastur",
+  "lang": "en",
+  "tags": [
+   "javascript",
+   "veb",
+   "boshlang'ich",
+   "brauzer"
+  ],
+  "desc": "JavaScript tilini noldan o'rgatuvchi, brauzer va Node.js bilan ishlashni ko'rsatuvchi kitob.",
+  "copies": 4,
+  "shelf": "DASTUR-034",
+  "category": "Dasturlash"
+ },
+ {
+  "id": 35,
+  "title": "Python Crash Course",
+  "author": "Eric Matthes",
+  "year": 2015,
+  "cat": "dastur",
+  "lang": "en",
+  "tags": [
+   "python",
+   "boshlang'ich",
+   "loyiha"
+  ],
+  "desc": "Python dasturlash tiliga amaliy loyihalar orqali tez kirish uchun boshlang'ich qo'llanma.",
+  "copies": 1,
+  "shelf": "DASTUR-035",
+  "category": "Dasturlash"
+ },
+ {
+  "id": 36,
+  "title": "Fluent Python",
+  "author": "Luciano Ramalho",
+  "year": 2015,
+  "cat": "dastur",
+  "lang": "en",
+  "tags": [
+   "python",
+   "ilg'or",
+   "idiomatik"
+  ],
+  "desc": "Python tilining chuqur imkoniyatlari va idiomatik kod yozish usullarini ochib beruvchi ilg'or darajadagi kitob.",
+  "copies": 3,
+  "shelf": "DASTUR-036",
+  "category": "Dasturlash"
+ },
+ {
+  "id": 37,
+  "title": "Designing Data-Intensive Applications",
+  "author": "Martin Kleppmann",
+  "year": 2017,
+  "cat": "dastur",
+  "lang": "en",
+  "tags": [
+   "ma'lumotlar bazasi",
+   "taqsimlangan tizim",
+   "arxitektura"
+  ],
+  "desc": "Ishonchli, kengaytiriladigan ma'lumotlar tizimlarini loyihalash: replikatsiya, bo'laklash, tranzaksiyalar.",
+  "copies": 5,
+  "shelf": "DASTUR-037",
+  "category": "Dasturlash"
+ },
+ {
+  "id": 38,
+  "title": "Database System Concepts",
+  "author": "Abraham Silberschatz va boshq.",
+  "year": 1986,
+  "cat": "dastur",
+  "lang": "en",
+  "tags": [
+   "ma'lumotlar bazasi",
+   "sql",
+   "relyatsion",
+   "tranzaksiya"
+  ],
+  "desc": "Relyatsion ma'lumotlar bazalari, SQL, normallashtirish va tranzaksiyalarni boshqarish bo'yicha darslik.",
+  "copies": 2,
+  "shelf": "DASTUR-038",
+  "category": "Dasturlash"
+ },
+ {
+  "id": 39,
+  "title": "Computer Networks",
+  "author": "Andrew S. Tanenbaum",
+  "year": 1981,
+  "cat": "dastur",
+  "lang": "en",
+  "tags": [
+   "kompyuter tarmoqlari",
+   "protokol",
+   "internet"
+  ],
+  "desc": "Kompyuter tarmoqlarining qatlamli modeli, protokollar va internet arxitekturasi bo'yicha klassik darslik.",
+  "copies": 4,
+  "shelf": "DASTUR-039",
+  "category": "Dasturlash"
+ },
+ {
+  "id": 40,
+  "title": "Operating System Concepts",
+  "author": "Abraham Silberschatz va boshq.",
+  "year": 1982,
+  "cat": "dastur",
+  "lang": "en",
+  "tags": [
+   "operatsion tizim",
+   "jarayon",
+   "xotira"
+  ],
+  "desc": "Operatsion tizimlar asoslari: jarayonlar, rejalashtirish, xotirani boshqarish va fayl tizimlari.",
+  "copies": 1,
+  "shelf": "DASTUR-040",
+  "category": "Dasturlash"
+ },
+ {
+  "id": 41,
+  "title": "Artificial Intelligence: A Modern Approach",
+  "author": "Stuart Russell, Peter Norvig",
+  "year": 1995,
+  "cat": "ai",
+  "lang": "en",
+  "tags": [
+   "sun'iy intellekt",
+   "agent",
+   "qidiruv",
+   "mantiq",
+   "ehtimollik"
+  ],
+  "desc": "Sun'iy intellekt bo'yicha eng keng tarqalgan darslik: aqlli agentlar, qidiruv, mantiq, ehtimollik va o'rganish.",
+  "copies": 3,
+  "shelf": "AI-041",
+  "category": "Sun'iy intellekt"
+ },
+ {
+  "id": 42,
+  "title": "Deep Learning",
+  "author": "Ian Goodfellow, Yoshua Bengio, Aaron Courville",
+  "year": 2016,
+  "cat": "ai",
+  "lang": "en",
+  "tags": [
+   "chuqur o'rganish",
+   "neyron tarmoq",
+   "mashinali o'rganish"
+  ],
+  "desc": "Chuqur neyron tarmoqlarning matematik asoslari va zamonaviy arxitekturalari bo'yicha fundamental kitob.",
+  "copies": 5,
+  "shelf": "AI-042",
+  "category": "Sun'iy intellekt"
+ },
+ {
+  "id": 43,
+  "title": "Pattern Recognition and Machine Learning",
+  "author": "Christopher M. Bishop",
+  "year": 2006,
+  "cat": "ai",
+  "lang": "en",
+  "tags": [
+   "mashinali o'rganish",
+   "ehtimollik",
+   "bayes",
+   "statistika"
+  ],
+  "desc": "Mashinali o'rganishning bayescha va ehtimollik yondashuvlariga asoslangan chuqur nazariy darsligi.",
+  "copies": 2,
+  "shelf": "AI-043",
+  "category": "Sun'iy intellekt"
+ },
+ {
+  "id": 44,
+  "title": "Hands-On Machine Learning with Scikit-Learn, Keras and TensorFlow",
+  "author": "Aurélien Géron",
+  "year": 2017,
+  "cat": "ai",
+  "lang": "en",
+  "tags": [
+   "mashinali o'rganish",
+   "python",
+   "amaliy",
+   "neyron tarmoq",
+   "scikit-learn"
+  ],
+  "desc": "Scikit-Learn va TensorFlow yordamida mashinali o'rganish modellarini amalda qurish bo'yicha qo'llanma.",
+  "copies": 4,
+  "shelf": "AI-044",
+  "category": "Sun'iy intellekt"
+ },
+ {
+  "id": 45,
+  "title": "The Elements of Statistical Learning",
+  "author": "Trevor Hastie, Robert Tibshirani, Jerome Friedman",
+  "year": 2001,
+  "cat": "ai",
+  "lang": "en",
+  "tags": [
+   "statistik o'rganish",
+   "regressiya",
+   "klassifikatsiya"
+  ],
+  "desc": "Regressiya, klassifikatsiya va ansambl usullarining statistik asoslarini yorituvchi ilg'or darslik.",
+  "copies": 1,
+  "shelf": "AI-045",
+  "category": "Sun'iy intellekt"
+ },
+ {
+  "id": 46,
+  "title": "Recommender Systems Handbook",
+  "author": "Francesco Ricci va boshq. (tahr.)",
+  "year": 2011,
+  "cat": "ai",
+  "lang": "en",
+  "tags": [
+   "tavsiya tizimlari",
+   "kollaborativ filtrlash",
+   "kontent"
+  ],
+  "desc": "Tavsiya tizimlari bo'yicha qo'llanma: kollaborativ filtrlash, kontentga asoslangan va gibrid usullar, baholash.",
+  "copies": 3,
+  "shelf": "AI-046",
+  "category": "Sun'iy intellekt"
+ },
+ {
+  "id": 47,
+  "title": "Introduction to Information Retrieval",
+  "author": "Christopher D. Manning, Prabhakar Raghavan, Hinrich Schütze",
+  "year": 2008,
+  "cat": "ai",
+  "lang": "en",
+  "tags": [
+   "axborot qidiruv",
+   "indeks",
+   "tf-idf",
+   "qidiruv tizimi"
+  ],
+  "desc": "Qidiruv tizimlari asoslari: teskari indeks, TF-IDF, vektor modeli, reytinglash va baholash metrikalari.",
+  "copies": 5,
+  "shelf": "AI-047",
+  "category": "Sun'iy intellekt"
+ },
+ {
+  "id": 48,
+  "title": "Speech and Language Processing",
+  "author": "Daniel Jurafsky, James H. Martin",
+  "year": 2000,
+  "cat": "ai",
+  "lang": "en",
+  "tags": [
+   "tabiiy til",
+   "nlp",
+   "lingvistika"
+  ],
+  "desc": "Tabiiy tilni qayta ishlash va nutqni tanish bo'yicha keng qamrovli darslik.",
+  "copies": 2,
+  "shelf": "AI-048",
+  "category": "Sun'iy intellekt"
+ },
+ {
+  "id": 49,
+  "title": "Al-kitob al-muxtasar fi hisob al-jabr val-muqobala",
+  "author": "Muhammad al-Xorazmiy",
+  "year": 820,
+  "cat": "meros",
+  "lang": "uz",
+  "tags": [
+   "algebra",
+   "tenglama",
+   "matematika",
+   "tarix"
+  ],
+  "desc": "Algebra fanining asosini solgan risola: chiziqli va kvadrat tenglamalarni yechish usullari bayon etilgan.",
+  "copies": 4,
+  "shelf": "MEROS-049",
+  "category": "Ilmiy meros"
+ },
+ {
+  "id": 50,
+  "title": "Tib qonunlari",
+  "author": "Abu Ali ibn Sino",
+  "year": 1025,
+  "cat": "meros",
+  "lang": "uz",
+  "tags": [
+   "tibbiyot",
+   "ensiklopediya",
+   "tarix"
+  ],
+  "desc": "O'rta asrlar tibbiyotining qomusi; Sharq va G'arbda asrlar davomida asosiy tibbiy darslik bo'lib kelgan.",
+  "copies": 1,
+  "shelf": "MEROS-050",
+  "category": "Ilmiy meros"
+ },
+ {
+  "id": 51,
+  "title": "Devonu lug'otit turk",
+  "author": "Mahmud Koshg'ariy",
+  "year": 1074,
+  "cat": "meros",
+  "lang": "uz",
+  "tags": [
+   "lug'at",
+   "tilshunoslik",
+   "turkiy tillar",
+   "tarix"
+  ],
+  "desc": "Turkiy tillarning ilk qomusiy lug'ati: so'zlar, maqollar va xalq og'zaki ijodi namunalari jamlangan.",
+  "copies": 3,
+  "shelf": "MEROS-051",
+  "category": "Ilmiy meros"
+ },
+ {
+  "id": 52,
+  "title": "Qutadg'u bilig",
+  "author": "Yusuf Xos Hojib",
+  "year": 1069,
+  "cat": "meros",
+  "lang": "uz",
+  "tags": [
+   "doston",
+   "didaktik",
+   "davlat boshqaruvi",
+   "axloq"
+  ],
+  "desc": "Davlatni adolat bilan boshqarish va inson kamoloti haqidagi turkiy tildagi ilk yirik didaktik doston.",
+  "copies": 5,
+  "shelf": "MEROS-052",
+  "category": "Ilmiy meros"
+ },
+ {
+  "id": 53,
+  "title": "Boburnoma",
+  "author": "Zahiriddin Muhammad Bobur",
+  "year": 1530,
+  "cat": "meros",
+  "lang": "uz",
+  "tags": [
+   "memuar",
+   "tarix",
+   "temuriylar",
+   "Hindiston"
+  ],
+  "desc": "Boburning o'z hayoti, Movarounnahr, Afg'oniston va Hindiston tabiati va xalqlari haqidagi memuar asari.",
+  "copies": 2,
+  "shelf": "MEROS-053",
+  "category": "Ilmiy meros"
+ },
+ {
+  "id": 54,
+  "title": "Calculus",
+  "author": "Michael Spivak",
+  "year": 1967,
+  "cat": "mat",
+  "lang": "en",
+  "tags": [
+   "matematik analiz",
+   "limit",
+   "hosila",
+   "integral"
+  ],
+  "desc": "Matematik analizni qat'iy isbotlar orqali o'rgatuvchi klassik darslik.",
+  "copies": 4,
+  "shelf": "MAT-054",
+  "category": "Matematika"
+ },
+ {
+  "id": 55,
+  "title": "Linear Algebra Done Right",
+  "author": "Sheldon Axler",
+  "year": 1995,
+  "cat": "mat",
+  "lang": "en",
+  "tags": [
+   "chiziqli algebra",
+   "vektor fazo",
+   "operator"
+  ],
+  "desc": "Chiziqli algebrani determinantlarsiz, vektor fazolar va operatorlar orqali tushuntiruvchi darslik.",
+  "copies": 1,
+  "shelf": "MAT-055",
+  "category": "Matematika"
+ },
+ {
+  "id": 56,
+  "title": "Concrete Mathematics",
+  "author": "Ronald Graham, Donald Knuth, Oren Patashnik",
+  "year": 1989,
+  "cat": "mat",
+  "lang": "en",
+  "tags": [
+   "diskret matematika",
+   "kombinatorika",
+   "informatika"
+  ],
+  "desc": "Informatika uchun zarur bo'lgan diskret matematika: yig'indilar, rekurrent munosabatlar, kombinatorika.",
+  "copies": 3,
+  "shelf": "MAT-056",
+  "category": "Matematika"
+ },
+ {
+  "id": 57,
+  "title": "Introduction to Probability",
+  "author": "Dimitri Bertsekas, John Tsitsiklis",
+  "year": 2002,
+  "cat": "mat",
+  "lang": "en",
+  "tags": [
+   "ehtimollik",
+   "statistika",
+   "tasodifiy miqdor"
+  ],
+  "desc": "Ehtimollar nazariyasi asoslari: tasodifiy miqdorlar, taqsimotlar va limit teoremalari.",
+  "copies": 5,
+  "shelf": "MAT-057",
+  "category": "Matematika"
+ },
+ {
+  "id": 58,
+  "title": "How to Solve It",
+  "author": "George Pólya",
+  "year": 1945,
+  "cat": "mat",
+  "lang": "en",
+  "tags": [
+   "masala yechish",
+   "evristika",
+   "mantiq"
+  ],
+  "desc": "Matematik masalalarni yechishning bosqichma-bosqich evristik usullari haqidagi mashhur qo'llanma.",
+  "copies": 2,
+  "shelf": "MAT-058",
+  "category": "Matematika"
+ },
+ {
+  "id": 59,
+  "title": "Economics",
+  "author": "Paul A. Samuelson",
+  "year": 1948,
+  "cat": "iqt",
+  "lang": "en",
+  "tags": [
+   "iqtisodiyot",
+   "makroiqtisodiyot",
+   "mikroiqtisodiyot",
+   "darslik"
+  ],
+  "desc": "Zamonaviy iqtisodiyot nazariyasining eng mashhur darsliklaridan biri: bozor, davlat va makroiqtisodiyot.",
+  "copies": 4,
+  "shelf": "IQT-059",
+  "category": "Iqtisodiyot"
+ },
+ {
+  "id": 60,
+  "title": "Principles of Economics",
+  "author": "N. Gregory Mankiw",
+  "year": 1997,
+  "cat": "iqt",
+  "lang": "en",
+  "tags": [
+   "iqtisodiyot",
+   "mikroiqtisodiyot",
+   "bozor",
+   "talab",
+   "taklif"
+  ],
+  "desc": "Iqtisodiyotning asosiy tamoyillari: talab va taklif, raqobat, inflyatsiya va iqtisodiy o'sish.",
+  "copies": 1,
+  "shelf": "IQT-060",
+  "category": "Iqtisodiyot"
+ },
+ {
+  "id": 61,
+  "title": "Xalqlar boyligi",
+  "author": "Adam Smit",
+  "year": 1776,
+  "cat": "iqt",
+  "lang": "uz",
+  "tags": [
+   "iqtisodiyot",
+   "klassik",
+   "bozor",
+   "mehnat taqsimoti"
+  ],
+  "desc": "Klassik siyosiy iqtisodning asosi: mehnat taqsimoti, erkin bozor va boylik manbalari tahlili.",
+  "copies": 3,
+  "shelf": "IQT-061",
+  "category": "Iqtisodiyot"
+ },
+ {
+  "id": 62,
+  "title": "Capital in the Twenty-First Century",
+  "author": "Thomas Piketty",
+  "year": 2013,
+  "cat": "iqt",
+  "lang": "en",
+  "tags": [
+   "iqtisodiyot",
+   "tengsizlik",
+   "kapital",
+   "daromad"
+  ],
+  "desc": "So'nggi ikki asrdagi boylik va daromad tengsizligining tarixiy-statistik tahlili.",
+  "copies": 5,
+  "shelf": "IQT-062",
+  "category": "Iqtisodiyot"
+ },
+ {
+  "id": 63,
+  "title": "Freakonomics",
+  "author": "Steven D. Levitt, Stephen J. Dubner",
+  "year": 2005,
+  "cat": "iqt",
+  "lang": "en",
+  "tags": [
+   "iqtisodiyot",
+   "statistika",
+   "qiziqarli",
+   "tahlil"
+  ],
+  "desc": "Kundalik hayotdagi kutilmagan hodisalarni iqtisodiy fikrlash va ma'lumotlar orqali tushuntiruvchi kitob.",
+  "copies": 2,
+  "shelf": "IQT-063",
+  "category": "Iqtisodiyot"
+ },
+ {
+  "id": 64,
+  "title": "Sapiens: Insoniyatning qisqacha tarixi",
+  "author": "Yuval Noy Harari",
+  "year": 2011,
+  "cat": "tarix",
+  "lang": "uz",
+  "tags": [
+   "tarix",
+   "insoniyat",
+   "madaniyat",
+   "evolyutsiya"
+  ],
+  "desc": "Ovchi-teruvchilardan bugungi kungacha insoniyat tarixining kognitiv, agrar va ilmiy inqiloblari.",
+  "copies": 4,
+  "shelf": "TARIX-064",
+  "category": "Tarix va falsafa"
+ },
+ {
+  "id": 65,
+  "title": "Guns, Germs, and Steel",
+  "author": "Jared Diamond",
+  "year": 1997,
+  "cat": "tarix",
+  "lang": "en",
+  "tags": [
+   "tarix",
+   "sivilizatsiya",
+   "geografiya"
+  ],
+  "desc": "Nega turli qit'alardagi jamiyatlar turlicha rivojlangani haqida geografiya va ekologiyaga asoslangan tadqiqot.",
+  "copies": 1,
+  "shelf": "TARIX-065",
+  "category": "Tarix va falsafa"
+ },
+ {
+  "id": 66,
+  "title": "Tez va sekin fikrlash",
+  "author": "Daniel Kaneman",
+  "year": 2011,
+  "cat": "psix",
+  "lang": "uz",
+  "tags": [
+   "psixologiya",
+   "qaror qabul qilish",
+   "kognitiv xatolar"
+  ],
+  "desc": "Inson tafakkurining tez (intuitiv) va sekin (mantiqiy) tizimlari hamda qaror qabul qilishdagi xatolar.",
+  "copies": 3,
+  "shelf": "PSIX-066",
+  "category": "Psixologiya"
+ },
+ {
+  "id": 67,
+  "title": "Atomic Habits",
+  "author": "James Clear",
+  "year": 2018,
+  "cat": "psix",
+  "lang": "en",
+  "tags": [
+   "odatlar",
+   "shaxsiy rivojlanish",
+   "motivatsiya"
+  ],
+  "desc": "Kichik odatlar orqali katta natijalarga erishish va yomon odatlardan qutulishning amaliy tizimi.",
+  "copies": 5,
+  "shelf": "PSIX-067",
+  "category": "Psixologiya"
+ },
+ {
+  "id": 68,
+  "title": "Hayot mazmunini izlab",
+  "author": "Viktor Frankl",
+  "year": 1946,
+  "cat": "psix",
+  "lang": "uz",
+  "tags": [
+   "psixologiya",
+   "ma'no",
+   "logoterapiya"
+  ],
+  "desc": "Kontslager tajribasi asosida hayot mazmunini topish va logoterapiya g'oyalari bayon etilgan asar.",
+  "copies": 2,
+  "shelf": "PSIX-068",
+  "category": "Psixologiya"
+ },
+ {
+  "id": 69,
+  "title": "Deep Work",
+  "author": "Cal Newport",
+  "year": 2016,
+  "cat": "psix",
+  "lang": "en",
+  "tags": [
+   "diqqat",
+   "samaradorlik",
+   "o'qish"
+  ],
+  "desc": "Chalg'imasdan chuqur diqqat bilan ishlash qobiliyatini rivojlantirish bo'yicha qo'llanma.",
+  "copies": 4,
+  "shelf": "PSIX-069",
+  "category": "Psixologiya"
+ },
+ {
+  "id": 70,
+  "title": "Do'st orttirish va odamlarga ta'sir qilish san'ati",
+  "author": "Deyl Karnegi",
+  "year": 1936,
+  "cat": "psix",
+  "lang": "uz",
+  "tags": [
+   "muloqot",
+   "shaxsiy rivojlanish",
+   "munosabatlar"
+  ],
+  "desc": "Odamlar bilan samarali muloqot qilish va ishonch qozonish bo'yicha amaliy tavsiyalar.",
+  "copies": 1,
+  "shelf": "PSIX-070",
+  "category": "Psixologiya"
+ },
+ {
+  "id": 71,
+  "title": "The Feynman Lectures on Physics",
+  "author": "Richard Feynman, Robert Leighton, Matthew Sands",
+  "year": 1963,
+  "cat": "fiz",
+  "lang": "en",
+  "tags": [
+   "fizika",
+   "mexanika",
+   "elektromagnetizm",
+   "kvant"
+  ],
+  "desc": "Mexanika, elektromagnetizm va kvant fizikasi bo'yicha mashhur ma'ruzalar to'plami.",
+  "copies": 3,
+  "shelf": "FIZ-071",
+  "category": "Fizika va astronomiya"
+ },
+ {
+  "id": 72,
+  "title": "Vaqtning qisqacha tarixi",
+  "author": "Stiven Xoking",
+  "year": 1988,
+  "cat": "fiz",
+  "lang": "uz",
+  "tags": [
+   "kosmologiya",
+   "qora tuynuk",
+   "koinot",
+   "vaqt"
+  ],
+  "desc": "Koinotning paydo bo'lishi, qora tuynuklar va vaqt tabiati haqida keng o'quvchiga mo'ljallangan kitob.",
+  "copies": 5,
+  "shelf": "FIZ-072",
+  "category": "Fizika va astronomiya"
+ },
+ {
+  "id": 73,
+  "title": "Cosmos",
+  "author": "Carl Sagan",
+  "year": 1980,
+  "cat": "fiz",
+  "lang": "en",
+  "tags": [
+   "astronomiya",
+   "koinot",
+   "ilm tarixi"
+  ],
+  "desc": "Koinot, yulduzlar va ilm-fan tarixi haqida ilmiy-ommabop asar.",
+  "copies": 2,
+  "shelf": "FIZ-073",
+  "category": "Fizika va astronomiya"
+ }
+]
