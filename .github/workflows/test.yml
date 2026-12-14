@@ -12,3 +12,13 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install scikit-learn pandas numpy && python ml/tavsiya.py
+
+  video:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: video } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with: { php-version: "8.3", extensions: "pdo_sqlite, curl, mbstring" }
+      - run: php tests/run.php
+      - run: php tests/http_smoke.php

@@ -1,0 +1,55 @@
+.admin-main { padding: 28px 20px 40px; min-height: 60vh; }
+.admin-nav { display: flex; gap: 4px; flex-wrap: wrap; margin: 0 auto; }
+.admin-nav a { text-decoration: none; color: var(--muted); padding: 10px 14px; border-radius: 99px; font-weight: 600; font-size: 15px; }
+.admin-nav a:hover { color: var(--ink); background: var(--bg2); }
+.admin-nav a[aria-current=page] { color: var(--ink); background: var(--bg2); }
+.top-actions form { margin: 0; }
+@media (max-width: 900px) { .admin .top .wrap { flex-wrap: wrap; padding-block: 8px; } .admin-nav { order: 3; width: 100%; overflow-x: auto; flex-wrap: nowrap; } .admin-nav a { flex: none; } }
+
+.alert { padding: 12px 16px; border-radius: 10px; margin-bottom: 18px; font-weight: 500; border-left: 4px solid var(--ok); background: color-mix(in srgb, var(--ok) 12%, transparent); }
+.alert.bad { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 12%, transparent); }
+.page-head { display: flex; justify-content: space-between; align-items: end; gap: 14px; flex-wrap: wrap; margin-bottom: 20px; }
+.page-head h1 { font-size: 32px; margin: 0; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 14px; margin-bottom: 22px; }
+.kpi { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+.kpi b { display: block; font-size: 34px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.kpi span { color: var(--muted); font-size: 14px; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 18px; }
+.bars { display: grid; gap: 10px; }
+.bar { display: grid; grid-template-columns: 130px minmax(0, 1fr) 40px; gap: 10px; align-items: center; font-size: 14px; }
+.bar .tr { height: 12px; background: var(--bg2); border-radius: 99px; overflow: hidden; }
+.bar .fl { height: 100%; background: var(--accent); border-radius: 99px; }
+.bar .v { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+th { font-size: 13px; color: var(--muted); font-weight: 600; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.mini { width: 96px; aspect-ratio: 16/9; object-fit: cover; border-radius: 6px; display: block; }
+.row-actions { display: flex; gap: 6px; justify-content: flex-end; flex-wrap: wrap; }
+.row-actions form { margin: 0; }
+.btn.sm { min-height: 36px; padding: 0 14px; font-size: 14px; }
+.btn.danger { color: var(--bad); }
+.form { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+.form .full { grid-column: 1 / -1; }
+.field { display: grid; gap: 6px; font-weight: 600; font-size: 14px; }
+.field input, .field select, .field textarea { font: 16px var(--font); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; min-height: 44px; width: 100%; }
+.field textarea { min-height: 120px; resize: vertical; }
+.field input[aria-invalid=true], .field select[aria-invalid=true], .field textarea[aria-invalid=true] { border-color: var(--bad); }
+.field .hint { font-weight: 400; color: var(--muted); font-size: 13px; }
+.err { color: var(--bad); font-weight: 500; font-size: 13px; }
+.yt-row { display: flex; gap: 10px; }
+.yt-row input { flex: 1; }
+.preview { display: grid; grid-template-columns: 200px 1fr; gap: 14px; align-items: center; background: var(--bg2); border-radius: 12px; padding: 12px; }
+.preview img { width: 100%; border-radius: 8px; aspect-ratio: 16/9; object-fit: cover; }
+@media (max-width: 600px) { .preview { grid-template-columns: 1fr; } .bar { grid-template-columns: 90px minmax(0,1fr) 36px; } }
+.login-wrap { min-height: 100vh; display: grid; place-items: center; padding: 20px; background: var(--hero); }
+.login-card { width: min(420px, 100%); background: var(--card); border-radius: 18px; padding: 32px; box-shadow: 0 20px 60px rgb(0 0 0 / .35); }
+.login-card h1 { font-size: 28px; }
+.login-card form { display: grid; gap: 16px; }
+.search-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+.search-row input, .search-row select { font: 16px var(--font); color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 99px; padding: 0 16px; min-height: 44px; }
+.search-row input { flex: 1; min-width: 200px; }
+
+td.nowrap { white-space: nowrap; }
+.row-actions { flex-wrap: nowrap; }

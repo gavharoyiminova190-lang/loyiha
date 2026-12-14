@@ -1,0 +1,50 @@
+{
+  "categories": [
+    { "slug": "darsliklar", "name": "Darsliklar" },
+    { "slug": "ilm-fan", "name": "Ilm-fan" },
+    { "slug": "texnologiya", "name": "Texnologiya" },
+    { "slug": "musiqa", "name": "Musiqa" },
+    { "slug": "motivatsiya", "name": "Motivatsiya" },
+    { "slug": "tarix", "name": "Tarix" }
+  ],
+  "videos": [
+    { "youtube_id": "rfscVS0vtbw", "category": "darsliklar", "title": "Learn Python - Full Course for Beginners [Tutorial]", "channel": "freeCodeCamp.org", "description": "Python dasturlash tilini noldan o'rganish uchun to'liq kurs: o'zgaruvchilar, shartlar, sikllar, funksiyalar, fayllar bilan ishlash va kichik loyihalar." },
+    { "youtube_id": "kqtD5dpn9C8", "category": "darsliklar", "title": "Python for Beginners - Learn Coding with Python in 1 Hour", "channel": "Programming with Mosh", "description": "Bir soat ichida Python asoslari: o'rnatish, birinchi dastur, ma'lumot turlari va oddiy hisob-kitoblar. Boshlovchilar uchun qisqa kirish." },
+    { "youtube_id": "PkZNo7MFNFg", "category": "darsliklar", "title": "Learn JavaScript - Full Course for Beginners", "channel": "freeCodeCamp.org", "description": "JavaScript tilining asosiy tushunchalari: o'zgaruvchilar, massivlar, obyektlar, funksiyalar va sikllar amaliy misollar bilan." },
+    { "youtube_id": "mU6anWqZJcc", "category": "darsliklar", "title": "Learn HTML5 and CSS3 From Scratch - Full Course", "channel": "freeCodeCamp.org", "description": "Veb-sahifa yaratishni HTML5 va CSS3 bilan noldan o'rganish: teglar, stil berish, maket va moslashuvchan dizayn." },
+    { "youtube_id": "OK_JCtrrv-c", "category": "darsliklar", "title": "PHP Programming Language Tutorial - Full Course", "channel": "freeCodeCamp.org", "description": "PHP tilida server tomonidagi dasturlash asoslari: sintaksis, formalar bilan ishlash, funksiyalar va obyektga yo'naltirilgan dasturlash." },
+    { "youtube_id": "HXV3zeQKqGY", "category": "darsliklar", "title": "SQL Tutorial - Full Database Course for Beginners", "channel": "freeCodeCamp.org", "description": "Relyatsion ma'lumotlar bazalari va SQL so'rovlari: jadval yaratish, ma'lumot qo'shish, tanlash, birlashtirish (JOIN) va loyihalash." },
+    { "youtube_id": "RGOj5yH7evk", "category": "darsliklar", "title": "Git and GitHub for Beginners - Crash Course", "channel": "freeCodeCamp.org", "description": "Git versiyalarni boshqarish tizimi va GitHub bilan ishlash: commit, branch, merge, pull request — jamoaviy loyihalar uchun zarur bilimlar." },
+    { "youtube_id": "8hly31xKli0", "category": "darsliklar", "title": "Algorithms and Data Structures Tutorial - Full Course for Beginners", "channel": "freeCodeCamp.org", "description": "Algoritmlar va ma'lumotlar tuzilmalari: qidiruv, saralash, bog'langan ro'yxatlar, rekursiya va algoritm murakkabligi (Big O)." },
+
+    { "youtube_id": "aircAruvnKk", "category": "ilm-fan", "title": "But what is a neural network? | Deep learning chapter 1", "channel": "3Blue1Brown", "description": "Neyron tarmoq nima va u qo'lda yozilgan raqamlarni qanday taniydi — qatlamlar, og'irliklar va faollashtirishning vizual tushuntirishi." },
+    { "youtube_id": "IHZwWFHWa-w", "category": "ilm-fan", "title": "Gradient descent, how neural networks learn | Deep Learning Chapter 2", "channel": "3Blue1Brown", "description": "Neyron tarmoq qanday o'rganadi: xatolik funksiyasi va gradient tushish usulining animatsion tushuntirishi." },
+    { "youtube_id": "fNk_zzaMoSs", "category": "ilm-fan", "title": "Vectors | Chapter 1, Essence of linear algebra", "channel": "3Blue1Brown", "description": "Chiziqli algebraning asosi bo'lgan vektor tushunchasi: fizika, informatika va matematika nuqtai nazaridan." },
+    { "youtube_id": "WUvTyaaNkzM", "category": "ilm-fan", "title": "The essence of calculus", "channel": "3Blue1Brown", "description": "Matematik analizning asosiy g'oyalari — hosila va integral — doira yuzini topish misolida vizual tarzda." },
+    { "youtube_id": "16W7c0mb-rE", "category": "ilm-fan", "title": "Emergence – How Stupid Things Become Smart Together", "channel": "Kurzgesagt – In a Nutshell", "description": "Oddiy qismlar birlashib murakkab va aqlli tizim hosil qilishi — chumolilar koloniyasi va hujayralar misolida emergentlik hodisasi." },
+    { "youtube_id": "QImCld9YubE", "category": "ilm-fan", "title": "Why Are You Alive – Life, Energy & ATP", "channel": "Kurzgesagt – In a Nutshell", "description": "Hayot energiyasi qayerdan keladi: hujayralardagi ATP molekulasi va energiya almashinuvining animatsion tushuntirishi." },
+    { "youtube_id": "6TcFvx8ajD4", "category": "ilm-fan", "title": "Why Do Planets Rotate in a Disk?", "channel": "Kurzgesagt – In a Nutshell", "description": "Nega sayyoralar va galaktikalar tekis disk shaklida aylanadi — impuls momenti va koinot fizikasi haqida." },
+
+    { "youtube_id": "zjkBMFhNj_g", "category": "texnologiya", "title": "[1hr Talk] Intro to Large Language Models", "channel": "Andrej Karpathy", "description": "Katta til modellari (LLM) qanday ishlaydi: o'qitish bosqichlari, imkoniyatlari, cheklovlari va xavfsizlik masalalari haqida ma'ruza." },
+    { "youtube_id": "kCc8FmEb1nY", "category": "texnologiya", "title": "Let's build GPT: from scratch, in code, spelled out.", "channel": "Andrej Karpathy", "description": "GPT uslubidagi til modelini noldan Python kodida qurish: tokenlash, attention mexanizmi va transformer arxitekturasi." },
+    { "youtube_id": "mIIqpQvEkH8", "category": "texnologiya", "title": "Build AI Agents From Scratch with JavaScript – Full Course", "channel": "freeCodeCamp.org", "description": "JavaScript yordamida sun'iy intellekt agentlarini yaratish: vositalar (tools), suhbatlarni saqlash va avtomatlashtirish." },
+    { "youtube_id": "lR931Iz8Z6U", "category": "texnologiya", "title": "Vector Databases Full Course for Beginners – Embeddings, Similarity Search & ChromaDB", "channel": "freeCodeCamp.org", "description": "Vektor ma'lumotlar bazalari, embeddinglar va o'xshashlik bo'yicha qidiruv — zamonaviy AI ilovalarining asosiy qismi." },
+    { "youtube_id": "wY5pQOTsGaA", "category": "texnologiya", "title": "How to Deploy, Secure, and Automate Full-Stack Web Apps – Course for Beginners", "channel": "freeCodeCamp.org", "description": "Veb-ilovani serverga joylashtirish, HTTPS bilan himoyalash va avtomatlashtirish — loyihani real foydalanuvchilarga yetkazish bosqichlari." },
+
+    { "youtube_id": "fJ9rUzIMcZQ", "category": "musiqa", "title": "Queen – Bohemian Rhapsody (Official Video Remastered)", "channel": "Queen Official", "description": "Rok musiqasi tarixidagi eng mashhur qo'shiqlardan biri — Queen guruhining rasmiy klipi, qayta ishlangan sifatda." },
+    { "youtube_id": "60ItHLz5WEA", "category": "musiqa", "title": "Alan Walker - Faded", "channel": "Alan Walker", "description": "Norvegiyalik prodyuser Alan Walkerning elektron musiqa janridagi mashhur qo'shig'i rasmiy klipi." },
+    { "youtube_id": "JGwWNGJdvx8", "category": "musiqa", "title": "Ed Sheeran - Shape of You (Official Music Video)", "channel": "Ed Sheeran", "description": "Ed Sheeranning dunyo bo'ylab mashhur bo'lgan pop qo'shig'i rasmiy videosi." },
+    { "youtube_id": "4NRXx6U8ABQ", "category": "musiqa", "title": "The Weeknd - Blinding Lights (Official Video)", "channel": "TheWeekndVEVO", "description": "The Weeknd ijrosidagi 80-yillar uslubidagi sintpop qo'shig'i rasmiy klipi." },
+    { "youtube_id": "kJQP7kiw5Fk", "category": "musiqa", "title": "Luis Fonsi - Despacito ft. Daddy Yankee", "channel": "LuisFonsiVEVO", "description": "Lotin Amerikasi pop musiqasining eng ko'p ko'rilgan kliplaridan biri." },
+
+    { "youtube_id": "iG9CE55wbtY", "category": "motivatsiya", "title": "Do schools kill creativity? | Sir Ken Robinson | TED", "channel": "TED", "description": "Ta'lim tizimi bolalardagi ijodkorlikni qanday so'ndirishi va maktab qanday bo'lishi kerakligi haqida mashhur TED nutqi." },
+    { "youtube_id": "arj7oStGLkU", "category": "motivatsiya", "title": "Inside the Mind of a Master Procrastinator | Tim Urban | TED", "channel": "TED", "description": "Ishni ortga surish odati qanday paydo bo'ladi va undan qanday qutulish mumkin — hazil aralash TED nutqi." },
+    { "youtube_id": "u4ZoJKF_VuA", "category": "motivatsiya", "title": "Start with why -- how great leaders inspire action | Simon Sinek | TEDxPugetSound", "channel": "TEDx Talks", "description": "Buyuk yetakchilar nega odamlarni ilhomlantira oladi: «Nima uchun?» savolidan boshlash g'oyasi." },
+    { "youtube_id": "H14bBuluwB8", "category": "motivatsiya", "title": "Grit: The Power of Passion and Perseverance | Angela Lee Duckworth | TED", "channel": "TED", "description": "Muvaffaqiyatda iqtidordan ko'ra qat'iyat va sabr-toqat muhimroq ekani haqida psixolog nutqi." },
+    { "youtube_id": "UF8uR6Z6KLc", "category": "motivatsiya", "title": "Steve Jobs' 2005 Stanford Commencement Address", "channel": "Stanford", "description": "Stiv Jobsning Stenford universiteti bitiruvchilariga hayot, sevgi va o'lim haqidagi mashhur nutqi." },
+
+    { "youtube_id": "Yocja_N5s1I", "category": "tarix", "title": "The Agricultural Revolution: Crash Course World History #1", "channel": "CrashCourse", "description": "Jahon tarixi kursining birinchi darsi: dehqonchilikning paydo bo'lishi insoniyat hayotini qanday o'zgartirgani." },
+    { "youtube_id": "jNQXAC9IVRw", "category": "tarix", "title": "Me at the zoo", "channel": "jawed", "description": "YouTube tarixidagi birinchi video (2005-yil). Platforma asoschilaridan biri hayvonot bog'ida suratga olingan." },
+    { "youtube_id": "LEENEFaVUzU", "category": "tarix", "title": "The Last Human – A Glimpse Into The Far Future", "channel": "Kurzgesagt – In a Nutshell", "description": "Insoniyatning o'tmishi va kelajagi: tarix davomida yashagan va kelajakda yashashi mumkin bo'lgan odamlar soni haqida." }
+  ]
+}

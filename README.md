@@ -80,6 +80,12 @@ print(len(xatolar), "ta xato misol")
 
 ---
 
+## 🎬 YouTube Video Manager
+
+YouTube API asosida videokontentni boshqarish platformasi (PHP + MySQL) — [`video/`](video/) papkasida.
+
+Jonli demo: https://gavharoyiminova190-lang.github.io/loyiha/video/
+
 ## 📚 ARM Kutubxona (BMI loyihasi)
 
 Universitet kutubxonasi uchun kitob qidirish va tavsiya tizimi — [`kutubxona/`](kutubxona/) papkasida.

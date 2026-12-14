@@ -1,0 +1,11 @@
+# Loyiha ildizi brauzerdan ochilsa — faqat public/ papkasiga yo'naltirish.
+# src/, database/, tools/, tests/ va .env ga to'g'ridan-to'g'ri kirish taqiqlanadi.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(src|database|tools|tests|storage|docs)(/|$) - [F,L]
+  RewriteRule ^\.env - [F,L]
+  RewriteRule ^$ public/ [L,R=302]
+</IfModule>
+<FilesMatch "^\.env|\.sqlite$|\.sql$|composer\.(json|lock)$">
+  Require all denied
+</FilesMatch>
