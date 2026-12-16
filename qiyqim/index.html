@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8"><title>Qiyqim sumkalari</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10182b);--ink:light-dark(#14203b,#eef2fb);--soft:light-dark(#4b5876,#b3bfd9);--line:light-dark(#cfd7e8,#33415f);--field:light-dark(#fff,#18233d);--denim:light-dark(#24488f,#1b3567);--gold:#f4b92f;--brick:light-dark(#b93a22,#ff8f75);--good:light-dark(#176b45,#6fd6a4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:800;line-height:1.08;letter-spacing:-.01em}h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:19px}
+.in{max-width:1180px;margin:auto;padding-inline:max(16px,3vw)}section{padding-block:clamp(36px,5vw,68px)}
+label{display:grid;gap:5px;font-weight:500;font-size:15px}
+input,select{font:400 16px Rubik,system-ui,sans-serif;width:100%;min-height:44px;padding:8px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--field);color:var(--ink)}
+button{font:700 16px Rubik,system-ui,sans-serif;min-height:46px;padding:8px 20px;border:0;border-radius:8px;background:var(--gold);color:#14203b;cursor:pointer}button.alt{background:none;color:inherit;border:1.5px solid currentColor}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.say{min-height:24px;font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:start;padding:9px 8px;border-bottom:1px solid var(--line)}td button{min-height:44px;padding:6px 10px;background:none;color:var(--brick);font-weight:500}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:inline-block;width:8.5em;color:var(--soft)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav{background:var(--denim);color:#fff;position:sticky;top:0;z-index:5}nav .in{display:flex;align-items:center;gap:4px 18px;min-height:56px;overflow-x:auto}nav b{font-size:21px;font-weight:800;margin-inline-end:auto}nav a{color:#fff;text-decoration:none;flex:none;padding:12px 2px;font-weight:500;font-size:15px}
+#sumka{background:var(--denim);color:#fff;padding-top:clamp(20px,3vw,40px)}#sumka .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(24px,5vw,72px);align-items:center}
+#bag{width:100%;max-height:560px;display:block}#sumka form{display:grid;gap:16px}#sumka p{color:#dbe4f7}.sw{display:flex;flex-wrap:wrap;gap:8px;border:0;padding:0;margin:0}.sw legend{font-weight:500;font-size:15px;margin-bottom:6px;padding:0}
+.sw button{padding:5px;border-radius:8px;background:#fff2;color:#fff;border:2px solid transparent;display:grid;gap:3px;font-size:14px;font-weight:500}.sw button[aria-pressed=true]{border-color:var(--gold)}.sw i{display:flex;border-radius:4px;overflow:hidden}.sw i s{width:19px;height:24px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sum{font-size:34px;font-weight:800;line-height:1.1}#sumka :focus-visible{outline-color:#fff}
+@media(max-width:680px){#sumka .in{grid-template-columns:minmax(0,1fr)}#bag{max-height:330px}nav b{margin-inline-end:8px}}
+</style>
+<nav><div class="in"><b>Qiyqim</b><a href="#sumka">Sumka</a><a href="#hisob">Hisob-kitob</a><a href="#daftar">Sinov daftari</a></div></nav>
+<section id="sumka"><div class="in">
+<svg id="bag" viewBox="50 20 420 530" role="img" aria-label="Tanlangan sumkaning ko‘rinishi"></svg>
+<form id="order"><h1>O‘z sumkangizni tuzing</h1><p>Tikuv sexlaridan qolgan matodan tikiladi, yuviladi va qayta-qayta ishlatiladi.</p>
+<fieldset class="sw" id="pal"><legend>Mato ranglari</legend></fieldset>
+<label>Sumkadagi yozuv<input id="txt" maxlength="12" value="Qiyqim" autocomplete="off"></label>
+<div class="two"><label>Nechta<input id="qty" type="number" min="1" max="500" value="1" inputmode="numeric"></label><label>Ismingiz<input id="who" maxlength="40" autocomplete="name"></label></div>
+<div><div class="sum" id="total"></div><p>35 000 so‘m / dona, o‘lchami 35 × 40 sm</p></div>
+<div class="row"><button>Buyurtma matnini nusxalash</button><button type="button" class="alt" id="mix">Boshqa naqsh</button></div><p class="say" id="osay" role="status">Nusxalangan matnni sotuvchiga Telegram orqali yuborasiz.</p></form>
+</div></section>
+
+<style>
+#hisob .g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px clamp(24px,5vw,64px);margin-top:24px}#hisob .f{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}#hisob .f label{align-content:end}
+.res{background:var(--gold);color:#14203b;padding:20px 24px;border-radius:10px;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}.res b{display:block;font-size:clamp(26px,3.6vw,40px);font-weight:800;line-height:1.1}.res p{grid-column:1/-1;font-weight:500}
+#ch{width:100%;height:300px;display:block;margin-top:16px}#ch text{font:500 14px Rubik,sans-serif;fill:var(--ink)}
+@media(max-width:680px){#hisob .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="hisob"><div class="in"><h2>Nechta sotsak, foyda boshlanadi?</h2>
+<div class="g"><form class="f" id="cf"></form><div><div class="res"><div>Zararsizlik nuqtasi<b id="be"></b></div><div>Oylik natija<b id="net"></b></div><p id="tip"></p></div><svg id="ch" role="img" aria-label="Tushum va jami xarajat grafigi"></svg></div></div>
+<p style="color:var(--soft);font-size:14px;margin-top:14px">Boshlang‘ich raqamlar shartli. Natijaga jamoa mehnati va jihoz eskirishi kirmagan.</p></div></section>
+
+<style>
+#daftar{background:light-dark(#fdf1d3,#1a2644)}.tab{margin-block:20px}.tab button{background:none;color:inherit;border:1.5px solid currentColor}.tab button[aria-selected=true]{background:var(--denim);color:#fff;border-color:var(--denim)}
+#nf{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;align-items:end}.st{display:flex;flex-wrap:wrap;gap:8px 36px;margin-block:24px 12px}.st b{display:block;font-size:30px;font-weight:800;line-height:1.1}.none{padding:26px 0;font-size:18px;color:var(--soft)}#list{margin-bottom:16px}
+footer{background:var(--denim);color:#fff;padding-block:24px}
+</style>
+<section id="daftar"><div class="in"><h2>Sinov daftari</h2><p style="margin-top:8px;max-width:62ch">Haqiqiy suhbat va sinov natijalarini shu yerga yozing. Hisob o‘zi chiqadi, yozuvlar faqat shu qurilmada saqlanadi.</p>
+<div class="row tab" role="tablist"><button role="tab" id="t0">Mijoz suhbati</button><button role="tab" id="t1">Sumka sinovi</button></div>
+<form id="nf"></form><div class="st" id="stat"></div><div id="list"></div>
+<div class="row"><button id="csv">Jadvalni nusxalash</button><button class="alt" id="undo" hidden>O‘chirilganni qaytarish</button></div><p class="say" id="dsay" role="status">Nusxani Word yoki Excelga qo‘ysangiz bo‘ladi.</p></div></section>
+<footer><div class="in"><b>Qiyqim</b>, mato qoldiqlaridan ko‘p martalik sumkalar. Farg‘ona, 2026</div></footer>
+
+<script>{
+const $=i=>document.getElementById(i),f=n=>(n<0?'−':'')+String(Math.abs(Math.round(n))).replace(/\B(?=(\d{3})+$)/g,' '),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const KEY='qiyqim1';let D={pal:0,seed:3,txt:'Qiyqim',calc:{},log:[[],[]]};try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&o.log)D={...D,...o}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D));return true}catch(e){return false}};
+const copy=async(t,el,ok)=>{try{await navigator.clipboard.writeText(t);el.textContent=ok}catch(e){const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();let r=false;try{r=document.execCommand('copy')}catch(x){}a.remove();el.textContent=r?ok:'Nusxalab bo‘lmadi. Matn: '+t}};
+// sumka
+const P=[['Bahor',['#f4b92f','#2f7d5b','#f7ead0','#d9573b','#6c9bd1']],['Dengiz',['#163a6b','#4f8fc0','#e8f1f7','#f4b92f','#8cc5d6']],['Atlas',['#b3263c','#f2c230','#2b2350','#f6efe4','#2c8c7c']],['Tun',['#20222b','#6b7080','#e9e6df','#c8452d','#3b4a6b']]];
+const bag=()=>{const c=P[D.pal][1];let r=D.seed*9301+49297,q='',last=[];const rnd=()=>(r=(r*9301+49297)%233280)/233280;
+ for(let i=0;i<16;i++){const x=90+i%4*85,y=190+(i>>2)*81;let k;do k=Math.floor(rnd()*5);while(i%4&&k==last[i-1]||k==last[i-4]);last[i]=k;const w=k==2?'#0003':'#fff9';q+=`<rect x="${x}" y="${y}" width="86" height="82" fill="${c[k]}"/>`;const m=Math.floor(rnd()*4);
+  if(m==0)for(let a=0;a<9;a++)q+=`<circle cx="${x+16+a%3*27}" cy="${y+15+(a/3|0)*25}" r="5" fill="${w}"/>`;if(m==1)for(let a=0;a<4;a++)q+=`<rect x="${x+8+a*21}" y="${y}" width="7" height="81" fill="${w}"/>`;if(m==2)q+=`<path d="M${x+42} ${y+14}l28 26-28 26-28-26z" fill="${w}"/>`;
+  q+=`<rect x="${x+4}" y="${y+4}" width="77" height="73" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="7 6" opacity=".8"/>`}
+ const t=D.txt.trim(),w=Math.max(110,t.length*19+36);
+ $('bag').innerHTML=`<defs><clipPath id="cp"><path d="M90 190H430L445 492Q446 514 424 514H96Q74 514 75 492Z"/></clipPath><linearGradient id="gr"><stop stop-color="#fff" stop-opacity=".2"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-opacity=".28"/></linearGradient></defs><ellipse cx="260" cy="524" rx="195" ry="15" fill="#0005"/><path d="M165 205V130Q165 42 260 42T355 130V205" fill="none" stroke="${c[0]}" stroke-width="24"/><path d="M174 190V130Q176 54 260 51" fill="none" stroke="#fff6" stroke-width="3" stroke-dasharray="8 6"/><g clip-path="url(#cp)"><rect x="60" y="190" width="30" height="330" fill="${c[1]}"/><rect x="430" y="190" width="30" height="330" fill="${c[1]}"/>${q}<rect x="60" y="190" width="400" height="330" fill="url(#gr)"/></g><rect x="84" y="174" width="352" height="36" rx="6" fill="${c[0]}"/><path d="M92 192H428" stroke="#fff9" stroke-width="2.5" stroke-dasharray="8 6"/>${t?`<rect x="${260-w/2}" y="322" width="${w}" height="62" rx="8" fill="#fff"/><text x="260" y="364" text-anchor="middle" font-size="31" font-weight="800" font-family="Rubik,sans-serif" fill="#14203b">${esc(t)}</text>`:''}`;
+ $('pal').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i==D.pal))};
+$('pal').insertAdjacentHTML('beforeend',P.map((p,i)=>`<button type="button" data-i="${i}"><i>${p[1].map(c=>`<s style="background:${c}"></s>`).join('')}</i>${p[0]}</button>`).join(''));
+$('pal').onclick=e=>{const b=e.target.closest('button');if(b){D.pal=+b.dataset.i;save();bag()}};$('txt').value=D.txt;$('txt').oninput=e=>{D.txt=e.target.value;save();bag()};$('mix').onclick=()=>{D.seed=D.seed%997+1;save();bag()};
+const qn=()=>Math.min(500,Math.max(1,Math.floor(+$('qty').value)||1)),tot=()=>$('total').textContent=f(qn()*35000)+' so‘m';$('qty').oninput=tot;tot();bag();
+$('order').onsubmit=e=>{e.preventDefault();const n=qn();copy(`Assalomu alaykum! "Qiyqim" sumkasiga buyurtma:\nRang: ${P[D.pal][0]}, naqsh №${D.seed}\nYozuv: ${D.txt.trim()||'yozuvsiz'}\nSoni: ${n} ta\nJami: ${f(n*35000)} so‘m${$('who').value.trim()?'\nIsm: '+$('who').value.trim():''}`,$('osay'),'Matn nusxalandi. Uni sotuvchiga Telegram orqali yuboring.')};
+// hisob
+const F=[['price','Sotuv narxi',35000],['sales','Oylik sotuv, dona',180],['mato','Mato qoldig‘i',5000],['astar','Astar, ip, tasma',4000],['tikuv','Tikuv haqi',8000],['qadoq','Yorliq va qadoq',2000],['yet','Yetkazish',1650],['tax','Aylanma solig‘i, %',1],['fix','Oylik doimiy xarajat',1680000],['goal','Oylik foyda maqsadi',1000000]];
+$('cf').innerHTML=F.map(x=>`<label>${x[1]}<input id="c_${x[0]}" type="number" min="0" step="any" inputmode="decimal" value="${+(D.calc[x[0]]??x[2])}"></label>`).join('')+'<button type="button" class="alt" id="rst" style="grid-column:1/-1">Boshlang‘ich qiymatlar</button>';
+const calc=()=>{const v={};F.forEach(x=>{v[x[0]]=Math.max(0,+$('c_'+x[0]).value||0)});const u=v.mato+v.astar+v.tikuv+v.qadoq+v.yet+v.price*v.tax/100,m=v.price-u,ok=m>0,be=ok?Math.ceil(v.fix/m-1e-9):null,net=v.sales*m-v.fix;
+ $('be').textContent=ok?f(be)+' dona':'yo‘q';$('net').textContent=f(net)+' so‘m';
+ $('tip').textContent=ok?`Bitta sumkadan ${f(m)} so‘m qoladi. Oyiga ${f(v.goal)} so‘m uchun ${f(Math.ceil((v.fix+v.goal)/m-1e-9))} dona sotish kerak.`:'Narx bitta sumkaning xarajatidan past yoki unga teng. Narxni oshiring yoki xarajatni kamaytiring.';
+ const s=$('ch'),W=s.clientWidth||600,H=300,mx=Math.max(10,v.sales*1.3,Math.min((be||0)*1.4,v.sales*6+500)),my=Math.max(mx*v.price,v.fix+mx*u)||1,X=q=>44+q/mx*(W-60),Y=a=>H-44-a/my*(H-84),l=(a,b,c)=>`<path d="M${X(0)} ${Y(a)}L${X(mx)} ${Y(b)}" stroke="${c}" stroke-width="4" fill="none"/>`;
+ let g=[0,.5,1].map(k=>`<path d="M44 ${Y(my*k)}H${W-16}" stroke="var(--line)"/><text x="38" y="${Y(my*k)+5}" text-anchor="end">${(my*k/1e6).toFixed(1).replace('.',',')}</text>`).join('')+`<text x="4" y="16">mln so‘m</text><text x="${W-16}" y="16" text-anchor="end"><tspan style="fill:light-dark(#24488f,#8fb3ff)">Tushum</tspan><tspan dx="14" style="fill:var(--brick)">Jami xarajat</tspan></text>`+l(0,mx*v.price,'light-dark(#24488f,#8fb3ff)').replace(/stroke="(light[^"]*)"/,'style="stroke:$1"')+l(v.fix,v.fix+mx*u,'var(--brick)');
+ if(ok&&be<=mx){const x=X(be);g+=`<path d="M${x} ${Y(be*v.price)}V${H-44}" stroke="var(--ink)" stroke-width="2" stroke-dasharray="6 5"/><circle cx="${x}" cy="${Y(be*v.price)}" r="7" fill="var(--ink)"/><text x="${x}" y="${H-24}" text-anchor="middle">${f(be)}</text>`}
+ g+=`<text x="${W-16}" y="${H-5}" text-anchor="end">oylik sotuv, dona</text>`;s.innerHTML=g};
+$('cf').oninput=e=>{D.calc[e.target.id.slice(2)]=+e.target.value||0;save();calc()};$('rst').onclick=()=>{D.calc={};F.forEach(x=>{$('c_'+x[0]).value=x[2]});save();calc()};const ro=new ResizeObserver(calc);ro.observe($('ch').parentNode);
+// daftar
+const N=(k,l,r=1)=>({k,l,t:'number',r}),O=(k,l,o)=>({k,l,o}),X=(k,l)=>({k,l,t:'text'});
+const K=[[O('who','Mijoz turi',['Talaba','Uy bekasi','Do‘kon egasi','Boshqa']),N('bags','Paket, haftasiga'),N('pay','Maqbul narx, so‘m'),X('note','Fikri')],[N('min','Tikish, daqiqa'),O('load','5 kg sinovi',['O‘tdi','O‘tmadi']),O('sold','Sotildimi',['Ha','Yo‘q']),O('again','Yana oladimi',['Ha','Yo‘q','So‘ralmadi']),X('note','Izoh')]];
+let T=0,gone=null;const avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:0;
+const form=()=>{$('nf').innerHTML=K[T].map(x=>`<label>${x.l}${x.o?`<select id="n_${x.k}">${x.o.map(o=>`<option>${o}</option>`).join('')}</select>`:`<input id="n_${x.k}" type="${x.t}" ${x.r?'min="0" required inputmode="numeric"':'maxlength="80"'}>`}</label>`).join('')+'<button>Qo‘shish</button>';[0,1].forEach(i=>$('t'+i).setAttribute('aria-selected',i==T))};
+const day=t=>{const d=new Date(t);return String(d.getDate()).padStart(2,'0')+'.'+String(d.getMonth()+1).padStart(2,'0')+'.'+d.getFullYear()};
+const list=()=>{const L=D.log[T],n=L.length;$('csv').disabled=!n;$('undo').hidden=!gone;
+ const s=T?[['Sinalgan',n+' / 10'],['O‘rtacha tikish',avg(L.map(r=>+r.min)).toFixed(1).replace('.',',')+' daq'],['Yukdan o‘tdi',L.filter(r=>r.load=='O‘tdi').length],['Sotildi',L.filter(r=>r.sold=='Ha').length]]:[['Suhbat',n+' / 20'],['O‘rtacha narx',f(avg(L.map(r=>+r.pay)))+' so‘m'],['35 000 ga rozi',L.filter(r=>+r.pay>=35000).length+' kishi'],['Haftasiga paket',avg(L.map(r=>+r.bags)).toFixed(1).replace('.',',')]];
+ $('stat').innerHTML=n?s.map(x=>`<div>${x[0]}<b>${x[1]}</b></div>`).join(''):'';
+ $('list').innerHTML=n?`<table class="stack"><thead><tr><th>Sana</th>${K[T].map(x=>`<th>${x.l}</th>`).join('')}<th></th></tr></thead><tbody>${L.map((r,i)=>`<tr><td data-l="Sana">${day(r.at)}</td>${K[T].map(x=>`<td data-l="${x.l}">${x.k=='pay'?f(+r.pay):esc(r[x.k]||'–')}</td>`).join('')}<td data-l=""><button data-d="${i}" aria-label="${i+1}-yozuvni o‘chirish">O‘chirish</button></td></tr>`).join('')}</tbody></table>`:`<p class="none">${T?'Birinchi sumka tikilgach, natijasini yozing. Maqsad 10 ta sumka.':'Birinchi suhbatni yozing. Maqsad 20 kishi.'}</p>`};
+$('t0').onclick=()=>{T=0;gone=null;form();list()};$('t1').onclick=()=>{T=1;gone=null;form();list()};
+$('nf').onsubmit=e=>{e.preventDefault();const r={at:Date.now()};K[T].forEach(x=>{r[x.k]=$('n_'+x.k).value.trim()});D.log[T].push(r);gone=null;const ok=save();form();list();$('dsay').textContent=ok?'Yozuv qo‘shildi.':'Brauzer saqlashga ruxsat bermadi. Sahifani yopishdan oldin jadvalni nusxalang.'};
+$('list').onclick=e=>{const b=e.target.closest('button');if(b){const i=+b.dataset.d;gone=[T,i,D.log[T].splice(i,1)[0]];save();list();$('dsay').textContent='Yozuv o‘chirildi.'}};
+$('undo').onclick=()=>{if(gone){D.log[gone[0]].splice(gone[1],0,gone[2]);gone=null;save();list();$('dsay').textContent='Yozuv qaytarildi.'}};
+$('csv').onclick=()=>copy([['№','Sana',...K[T].map(x=>x.l)],...D.log[T].map((r,i)=>[i+1,day(r.at),...K[T].map(x=>String(r[x.k]).replace(/\s+/g,' '))])].map(r=>r.join('\t')).join('\n'),$('dsay'),'Jadval nusxalandi. Word yoki Excelga qo‘ying.');
+form();list();
+}</script></body></html>
