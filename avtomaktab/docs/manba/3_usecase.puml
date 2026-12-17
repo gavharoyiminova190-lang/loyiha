@@ -1,0 +1,48 @@
+@startuml
+skinparam defaultFontName Liberation Sans
+skinparam defaultFontSize 13
+skinparam shadowing false
+skinparam ArrowColor #1F3A5F
+skinparam dpi 200
+skinparam roundcorner 6
+left to right direction
+skinparam usecase { 
+ BackgroundColor #EAF0F7
+ BorderColor #1F3A5F 
+}
+skinparam actorBorderColor #1F3A5F
+skinparam actorBackgroundColor #F6C445
+skinparam rectangleBorderColor #1F3A5F
+actor "O‘quvchi" as O
+actor "Instruktor" as I
+rectangle "Avtomaktab axborot tizimi" {
+ usecase "UC-01 Mashg‘ulotga\nyozilish" as U1
+ usecase "UC-02 Mashg‘ulotni\nbekor qilish" as U2
+ usecase "UC-03 Soat va to‘lov\nqoldig‘ini ko‘rish" as U3
+ usecase "UC-04 Ish vaqtini\nbelgilash" as U4
+ usecase "UC-05 Mashg‘ulot\nnatijasini qayd etish" as U5
+ usecase "UC-06 O‘quvchini\nro‘yxatga olish" as U6
+ usecase "UC-07 Avtoparkni\nboshqarish" as U7
+ usecase "UC-08 To‘lovni\nqabul qilish" as U8
+ usecase "UC-09 Oylik hisobotni\nolish" as U9
+ usecase "UC-10 Shartlarni tekshirish\n(bandlik, to‘lov, limit)" as U10
+ usecase "UC-11 Kutish ro‘yxatiga\nqo‘shilish" as U11
+ usecase "UC-12 Xabarnoma\nyuborish" as U12
+}
+actor "Administrator" as A
+actor "Kassir" as K
+actor "Direktor" as D
+O -- U1
+O -- U2
+O -- U3
+I -- U4
+I -- U5
+U6 ------ A
+U7 ------ A
+U1 ---- A
+U8 ------ K
+U9 ------ D
+U1 ..> U10 : <<include>>
+U2 ..> U12 : <<include>>
+U11 ..> U1 : <<extend>>\n(bo‘sh vaqt yo‘q)
+@enduml

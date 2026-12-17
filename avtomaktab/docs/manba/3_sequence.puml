@@ -1,0 +1,48 @@
+@startuml
+skinparam defaultFontName Liberation Sans
+skinparam defaultFontSize 13
+skinparam shadowing false
+skinparam ArrowColor #1F3A5F
+skinparam dpi 200
+skinparam roundcorner 6
+skinparam sequence {
+ LifeLineBorderColor #1F3A5F
+ ParticipantBackgroundColor #D5E1EF
+ ParticipantBorderColor #1F3A5F
+ ActorBackgroundColor #F6C445
+ ActorBorderColor #1F3A5F
+}
+hide footbox
+actor "O‘quvchi" as O
+participant "Veb-ilova (PWA)" as W
+participant "JadvalXizmati\n(REST API)" as J
+participant "TolovXizmati" as T
+database "PostgreSQL" as DB
+participant "Xabar xizmati" as X
+O -> W : sana va toifani tanlaydi
+W -> J : GET /slotlar?sana=&toifa=
+J -> DB : bo‘sh vaqtlarni qidirish
+DB --> J : slotlar ro‘yxati
+J --> W : 200 OK (slotlar)
+W --> O : bo‘sh vaqtlar
+O -> W : vaqtni tanlab, tasdiqlaydi
+W -> J : POST /mashgulotlar
+J -> T : tolovYetarlimi(oquvchi)
+T --> J : ha / yo‘q
+alt to‘lov yetarli emas
+ J --> W : 402 (qarz miqdori)
+ W --> O : to‘lov haqida xabar
+else to‘lov yetarli
+ J -> DB : INSERT mashgulot
+ alt vaqt band bo‘lib qolgan
+  DB --> J : EXCLUDE cheklovi xatosi
+  J --> W : 409 (vaqt band)
+  W --> O : boshqa vaqt taklif qilinadi
+ else yozuv saqlandi
+  DB --> J : mashgulot_id
+  J -> X : tasdiq va eslatmalarni navbatga qo‘yish
+  J --> W : 201 Created
+  W --> O : tasdiq oynasi
+ end
+end
+@enduml

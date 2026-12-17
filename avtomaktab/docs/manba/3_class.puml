@@ -1,0 +1,111 @@
+@startuml
+skinparam defaultFontName Liberation Sans
+skinparam defaultFontSize 13
+skinparam shadowing false
+skinparam ArrowColor #1F3A5F
+skinparam dpi 200
+skinparam roundcorner 6
+skinparam class {
+ BackgroundColor #EAF0F7
+ HeaderBackgroundColor #D5E1EF
+ BorderColor #1F3A5F
+}
+skinparam classAttributeIconSize 0
+hide empty members
+skinparam nodesep 75
+class KutishRoyxati {
+ - sanadan : Date
+ - sanagacha : Date
+ - holat : String
+ + vaqtTaklifQilish() : void
+}
+class AuditJurnali {
+ - amal : String
+ - obyekt : String
+ - vaqt : DateTime
+}
+abstract class Foydalanuvchi {
+ # id : int
+ # login : String
+ - parolXesh : String
+ # fio : String
+ # telefon : String
+ # rol : Rol
+ # faol : boolean
+ + kirish(parol : String) : boolean
+ + parolniAlmashtirish(yangi : String) : void
+}
+class Oquvchi {
+ - tugilganSana : Date
+ - qabulSana : Date
+ + otilganSoat() : int
+ + qolganSoat() : int
+ + qarz() : Decimal
+}
+class Instruktor {
+ - guvohnomaRaqami : String
+ - stajYil : int
+ + bandmi(b : DateTime, t : DateTime) : boolean
+}
+class Guruh {
+ - nomi : String
+ - boshlanish : Date
+ - tugash : Date
+ + oquvchiQoshish(o : Oquvchi) : void
+}
+class Toifa {
+ - kod : String
+ - nomi : String
+ - amaliySoat : int
+ - narx : Decimal
+}
+class IshVaqti {
+ - haftaKuni : int
+ - boshlanish : Time
+ - tugash : Time
+ + slotlar(sana : Date) : List
+}
+class Avtomobil {
+ - davlatRaqami : String
+ - model : String
+ - uzatma : String
+ - holat : AvtoHolat
+ + tamirgaOlish() : void
+}
+class Mashgulot {
+ - boshlanish : DateTime
+ - tugash : DateTime
+ - holat : Holat
+ - baho : int
+ - izoh : String
+ + bekorQilish() : void
+ + natijaKiritish(baho : int, izoh : String) : void
+}
+class Tolov {
+ - summa : Decimal
+ - usul : String
+ - sana : Date
+ + kvitansiya() : File
+}
+class Xabarnoma {
+ - kanal : String
+ - matn : String
+ - yuborishVaqti : DateTime
+ - holat : String
+ + yuborish() : void
+}
+Foydalanuvchi <|-- Oquvchi
+Foydalanuvchi <|-- Instruktor
+Foydalanuvchi "1" -left- "0..*" AuditJurnali
+Guruh "1" o-right- "0..*" Oquvchi : agregatsiya
+Toifa "1" -right- "0..*" Guruh
+Instruktor "0..*" -- "1..*" Toifa : o‘rgatadi
+Instruktor "1" *-left- "1..*" IshVaqti : kompozitsiya
+Oquvchi "1" -- "0..*" Mashgulot : qatnashadi
+Instruktor "1" -- "0..*" Mashgulot : o‘tkazadi
+Avtomobil "1" -right- "0..*" Mashgulot
+Toifa "1" -- "0..*" Avtomobil
+Oquvchi "1" -right- "0..*" KutishRoyxati
+Oquvchi "1" -- "0..*" Tolov
+Mashgulot "0..1" *-- "0..*" Xabarnoma
+@enduml

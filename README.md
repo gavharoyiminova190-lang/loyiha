@@ -104,3 +104,9 @@ Jonli demo: https://gavharoyiminova190-lang.github.io/loyiha/kutubxona/
 O'qish soati, davomat va uyqu soatini kiritasiz, chiziqli regressiya modeli esa ballni bashorat qiladi.
 
 Sayt havolasi: https://gavharoyiminova190-lang.github.io/loyiha/
+
+## 🚗 Avtomaktab: haydash jadvali
+
+Avtomaktab o‘quvchilari, instruktorlari va avtomobillari uchun axborot tizimi — [`avtomaktab/`](avtomaktab/) papkasida.
+
+Jonli sayt: https://gavharoyiminova190-lang.github.io/loyiha/avtomaktab/
