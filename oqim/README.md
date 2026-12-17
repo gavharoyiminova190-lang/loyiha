@@ -4,6 +4,8 @@ Mustaqil ta’lim loyihasi: WIP limitli Kanban doskasi, oqim metrikalari va o‘
 
 ## Topshiriqlar
 
+**Hammasi bitta faylda:** [Oqim_umumiy_hisobot.docx](hujjatlar/Oqim_umumiy_hisobot.docx). Quyida har biri alohida:
+
 | № | Mavzu | Hisobot |
 |---|---|---|
 | 1 | IT-loyihani tashabbuslash va rejalashtirish | [Word](hujjatlar/1-topshiriq_Tashabbuslash_va_rejalashtirish.docx) |
