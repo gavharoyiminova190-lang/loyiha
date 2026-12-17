@@ -1,0 +1,2 @@
+{ "name": "oqim", "version": "1.0.0", "private": true, "type": "module",
+  "scripts": { "test": "node --test tests/run.test.mjs", "tajriba": "node tools/tajriba.mjs" } }

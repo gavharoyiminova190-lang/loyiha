@@ -22,3 +22,12 @@ jobs:
         with: { php-version: "8.3", extensions: "pdo_sqlite, curl, mbstring" }
       - run: php tests/run.php
       - run: php tests/http_smoke.php
+
+  oqim:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: oqim } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node --test tests/run.test.mjs

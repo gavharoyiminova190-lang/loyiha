@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanban va Scrum qo‘llanmasi</title>
+<meta name="description" content="Kanban va Scrum haqida oltita qisqa maqola.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e3b38'/%3E%3Cpath d='M7 8h5v16H7zM14 8h5v11h-5zM21 8h5v6h-5z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#matn">Asosiy mazmunga o‘tish</a>
+<header class="top">
+  <a class="logo" href="index.html#doska"><svg viewBox="0 0 20 18" width="22" aria-hidden="true"><path d="M0 0h5v18H0zM7.5 0h5v12h-5zM15 0h5v7h-5z" fill="currentColor"/></svg>Oqim</a>
+  <nav aria-label="Bo‘limlar"><a href="index.html#doska">Doska</a><a href="index.html#metrika">Metrikalar</a><a href="index.html#tajriba">Tajriba</a><a href="qollanma.html" aria-current="page">Qo‘llanma</a></nav>
+</header>
+<main id="matn"><div class="head"><div><h1>Kanban va Scrum qo‘llanmasi</h1><p>Oltita qisqa maqola. Har birini o‘qigach, <a href="index.html#doska">doskada</a> sinab ko‘ring.</p></div></div>
+<div class="art"><aside aria-label="Mundarija"><a href="#kanban">1. Kanban nima?</a><a href="#wip">2. WIP limitini qanday tanlash kerak?</a><a href="#metrika">3. To‘rtta metrika va Litl qonuni</a><a href="#scrum">4. Scrum: rollar, tadbirlar, artefaktlar</a><a href="#tanlov">5. Scrum yoki Kanban: qaysi birini tanlash kerak?</a><a href="#himoya">6. Loyihani yopish va himoyaga tayyorlanish</a></aside><div>
+<article id="kanban"><h2>1. Kanban nima?</h2><p>Kanban yapon tilida “ko‘rsatkich karta” degan ma’noni bildiradi. Usul XX asr o‘rtalarida Toyota zavodida Taiichi Ohno boshchiligida shakllangan: har bir uchastka faqat keyingi uchastka so‘ragan qismni tayyorlagan. Keyinchalik David J. Anderson bu tamoyilni dasturlash va boshqa aqliy ishlarga moslagan.</p>
+<p>Bilim bilan bog‘liq ish ko‘rinmaydi: matn ham, kod ham kompyuter ichida turadi. Shuning uchun birinchi qadam ishni ko‘rinadigan qilish. Har bir vazifa bitta karta, har bir bosqich bitta ustun bo‘ladi.</p>
+<h3>Olti amaliyot</h3>
+<ul><li>Ish jarayonini ko‘rinadigan qiling.</li><li>Boshlangan ish miqdorini cheklang.</li><li>Oqimni boshqaring: odam band-bo‘shligiga emas, karta qayerda turib qolganiga qarang.</li><li>Qoidalarni yozib qo‘ying.</li><li>Fikr almashish uchun muntazam uchrashing.</li><li>Birgalikda, kichik tajribalar bilan yaxshilang.</li></ul>
+<p>Kanbanni boshlash uchun lavozim yoki tartibni birdan o‘zgartirish shart emas. Hozirgi jarayonni doskaga chizasiz va shu yerdan yaxshilaysiz.</p></article>
+<article id="wip"><h2>2. WIP limitini qanday tanlash kerak?</h2><p>WIP (work in progress) boshlangan, lekin tugamagan ish degani. Limit ustunda bir vaqtda nechta karta turishi mumkinligini belgilaydi. Ustun to‘lsa, yangi karta olinmaydi, jamoa avval turgan ishni tugatadi.</p>
+<h3>Boshlang‘ich qiymat</h3>
+<p>Ustunda ishlaydigan odamlar sonidan boshlang. Ikki muallif bo‘lsa, “Jarayonda” limiti 2 yoki 3 bo‘ladi. Keyin kuzating:</p>
+<ul><li>Odamlar tez-tez bo‘sh qolsa va navbatda ish bo‘lsa, limit juda past.</li><li>Kartalar kunlab qimirlamay tursa, limit juda baland.</li><li>Limit hech qachon to‘lmasa, u hech narsani cheklamayapti.</li></ul>
+<h3>Limit to‘lganda nima qilinadi?</h3>
+<p>Eng o‘ngdagi tiqilgan kartaga yordam beriladi. Masalan, tekshiruv ustuni to‘lgan bo‘lsa, muallif yangi maqola boshlamaydi, hamkasbining matnini o‘qib beradi. Limitni har safar ko‘tarish esa muammoni yashiradi.</p>
+<p>Limit jazo emas, signal. U qaysi bosqich sekinligini hammaga ko‘rsatadi.</p></article>
+<article id="metrika"><h2>3. To‘rtta metrika va Litl qonuni</h2><p>Kanbanda to‘rtta son yetarli: WIP, lead time, cycle time va o‘tkazuvchanlik.</p>
+<ul><li><b>Lead time:</b> jamoa ishni qabul qilgan paytdan tugaguncha o‘tgan vaqt. Buyurtmachi shuni sezadi.</li><li><b>Cycle time:</b> ish haqiqatda boshlangandan tugaguncha o‘tgan vaqt.</li><li><b>O‘tkazuvchanlik:</b> ma’lum muddatda tugagan kartalar soni.</li><li><b>WIP:</b> hozir ishda turgan kartalar soni.</li></ul>
+<p>Boshlanish nuqtasi har jamoada boshqacha bo‘lishi mumkin. Muhimi, uni bir marta kelishib, o‘zgartirmaslik.</p>
+<h3>Litl qonuni</h3>
+<p class="f1">O‘rtacha cycle time = o‘rtacha WIP / o‘rtacha o‘tkazuvchanlik</p>
+<p>Ishda 6 ta karta bo‘lsa va kuniga 2 tasi tugasa, bitta karta o‘rtacha 3 kun oladi. Formula barqaror oqimda va o‘rtacha qiymatlarda ishlaydi, alohida karta haqida hech narsa demaydi.</p>
+<h3>Nega faqat o‘rtachaga qaramaslik kerak?</h3>
+<p>Bitta juda kechikkan karta o‘rtachani siljitadi. Shuning uchun muddat va’da qilishda 85-persentil qulay: “kartalarning 85 foizi 4 kundan oshmagan” degan gap “o‘rtacha 3 kun”dan foydaliroq.</p></article>
+<article id="scrum"><h2>4. Scrum: rollar, tadbirlar, artefaktlar</h2><p>Scrum murakkab mahsulotni qisqa va bir xil uzunlikdagi bosqichlarda, ya’ni sprintlarda yaratishga yordam beradi. Scrum Guide (2020) bo‘yicha sprint bir oydan oshmaydi, jamoa odatda 10 kishidan ko‘p bo‘lmaydi.</p>
+<h3>Uchta mas’uliyat</h3>
+<ul><li><b>Product Owner</b> mahsulot qiymati va backlog tartibiga javob beradi.</li><li><b>Scrum Master</b> Scrum to‘g‘ri tushunilishi va jamoa samaradorligiga javob beradi.</li><li><b>Developers</b> har sprintda ishlaydigan natija yaratadi.</li></ul>
+<h3>Tadbirlar</h3>
+<p>Sprintning o‘zi, sprint rejalash, kundalik 15 daqiqalik uchrashuv, sprint sharhi va retrospektiva. Bir oylik sprint uchun rejalash ko‘pi bilan 8 soat, sharh 4 soat, retrospektiva 3 soat. Sprint qisqa bo‘lsa, bu vaqtlar ham odatda qisqaradi.</p>
+<h3>Artefaktlar va majburiyatlar</h3>
+<ul><li>Product Backlog: mahsulot maqsadi.</li><li>Sprint Backlog: sprint maqsadi.</li><li>Inkrement: “bajarildi” mezoni (Definition of Done).</li></ul>
+<p>Mezonga yetmagan ish inkrementga kirmaydi va sharhda ko‘rsatilmaydi, u backlogga qaytadi.</p></article>
+<article id="tanlov"><h2>5. Scrum yoki Kanban: qaysi birini tanlash kerak?</h2><p>Ikkalasi ham ishni ko‘rinadigan qiladi va ortiqcha ishni kamaytiradi. Farqi ritmda: Scrum sprint bilan, Kanban uzluksiz oqim bilan ishlaydi.</p>
+<div class="scroll"><table><thead><tr><th>Belgi</th><th style="text-align:left">Scrum</th><th style="text-align:left">Kanban</th></tr></thead><tbody>
+<tr><td>Ritm</td><td style="text-align:left">Bir xil uzunlikdagi sprintlar</td><td style="text-align:left">Uzluksiz oqim</td></tr>
+<tr><td>Cheklov</td><td style="text-align:left">Sprint sig‘imi</td><td style="text-align:left">Ustunlardagi WIP limiti</td></tr>
+<tr><td>Rollar</td><td style="text-align:left">Uchta mas’uliyat belgilangan</td><td style="text-align:left">Yangi rol shart emas</td></tr>
+<tr><td>O‘zgarish</td><td style="text-align:left">Sprint maqsadiga xavf solmasa</td><td style="text-align:left">Joy bo‘shashi bilan</td></tr>
+<tr><td>Ko‘p ishlatiladigan o‘lchov</td><td style="text-align:left">Velocity, burndown</td><td style="text-align:left">Cycle time, o‘tkazuvchanlik</td></tr></tbody></table></div>
+<h3>Oddiy qoida</h3>
+<ul><li>Ishlar mayda, bir-biriga o‘xshash va to‘xtovsiz kelsa (kontent, texnik yordam), Kanban qulay.</li><li>Yangi mahsulot yaratilsa va har ikki haftada fikr kerak bo‘lsa, Scrum qulay.</li></ul>
+<p>Birini tanlash ikkinchisini taqiqlamaydi. Scrum jamoasi sprint ichida WIP limiti ishlatishi mumkin, buni ko‘pincha Scrumban deyishadi.</p></article>
+<article id="himoya"><h2>6. Loyihani yopish va himoyaga tayyorlanish</h2><p>Loyiha kod yozilgani bilan tugamaydi. Natija topshirilgan, hujjatlar joyida va saboqlar yozilgan bo‘lishi kerak.</p>
+<h3>Yopish ro‘yxati</h3>
+<ul><li>Har bir maqsad natija bilan solishtirildi.</li><li>Qabul mezonlari bajarilgani dalil bilan ko‘rsatildi.</li><li>Kod, hujjat va havolalar bitta joyda.</li><li>Bajarilmagan ishlar ochiq yozildi.</li><li>Retrospektiva o‘tkazildi.</li></ul>
+<h3>Himoya nutqi</h3>
+<p>Yetti daqiqaga mo‘ljallang: muammo, yechim, jonli namoyish, natija, xulosa. Namoyishga eng ko‘p vaqt bering, chunki ishlaydigan mahsulot slayddan ishonchliroq.</p>
+<p>Internet uzilishiga tayyor turing: ekran tasvirlari va mahalliy nusxa yoningizda bo‘lsin.</p>
+<h3>Savollarga javob</h3>
+<p>Avval qisqa javob bering, keyin dalil keltiring. Bilmasangiz, shuni ayting va qanday tekshirishingizni tushuntiring. Cheklovlarni o‘zingiz aytsangiz, komissiya ularni kamchilik emas, tahlil deb qabul qilishi osonroq.</p></article>
+<article id="manba"><h2>Manbalar</h2><ul><li>Schwaber K., Sutherland J. The Scrum Guide, 2020. <a href="https://scrumguides.org">scrumguides.org</a></li><li>Anderson D. J. Kanban: Successful Evolutionary Change for Your Technology Business. Blue Hole Press, 2010.</li><li>Little J. D. C. A Proof for the Queuing Formula: L = λW. Operations Research, 9(3), 1961.</li><li>Ohno T. Toyota Production System. Productivity Press, 1988.</li></ul></article></div></div></main>
+</body>
+</html>

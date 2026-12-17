@@ -1,0 +1,86 @@
+{
+  "eslatma": "Simulyatsiya natijasi, haqiqiy jamoa o‘lchovi emas",
+  "N": 500,
+  "faraz": {
+    "cards": 30,
+    "perDay": 1.5,
+    "hours": 8,
+    "writers": 2,
+    "write": [
+      4,
+      8,
+      16
+    ],
+    "review": [
+      3,
+      5,
+      10
+    ],
+    "switchLoss": 0.1,
+    "maxParallel": 4
+  },
+  "asosiy": {
+    "A": {
+      "total": 12.07,
+      "lead": 12.07,
+      "cycle": 11.16,
+      "cycle85": 15.15,
+      "wip": 9.12,
+      "days": 36.61,
+      "perWeek": 4.11,
+      "eff": 26.96
+    },
+    "B": {
+      "total": 4.35,
+      "lead": 4.31,
+      "cycle": 3.04,
+      "cycle85": 3.53,
+      "wip": 3.53,
+      "days": 25.79,
+      "perWeek": 5.83,
+      "eff": 53.22
+    },
+    "C": {
+      "total": 2.96,
+      "lead": 2.96,
+      "cycle": 2.55,
+      "cycle85": 3.08,
+      "wip": 3.45,
+      "days": 22.2,
+      "perWeek": 6.76,
+      "eff": 72.08
+    }
+  },
+  "yoqotishsiz": {
+    "A": {
+      "total": 7.45,
+      "lead": 7.45,
+      "cycle": 7.44,
+      "cycle85": 9.67,
+      "wip": 7.93,
+      "days": 28.1,
+      "perWeek": 5.35,
+      "eff": 31.14
+    },
+    "B": {
+      "total": 4.35,
+      "lead": 4.31,
+      "cycle": 3.04,
+      "cycle85": 3.53,
+      "wip": 3.53,
+      "days": 25.79,
+      "perWeek": 5.83,
+      "eff": 53.22
+    },
+    "C": {
+      "total": 2.96,
+      "lead": 2.96,
+      "cycle": 2.55,
+      "cycle85": 3.08,
+      "wip": 3.45,
+      "days": 22.2,
+      "perWeek": 6.76,
+      "eff": 72.08
+    }
+  }
+}
