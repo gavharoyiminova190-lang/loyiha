@@ -1,0 +1,144 @@
+@startuml
+skinparam defaultFontName Liberation Sans
+skinparam defaultFontSize 13
+skinparam shadowing false
+skinparam ArrowColor #1F3A5F
+skinparam dpi 200
+skinparam roundcorner 6
+' Crow's Foot (IE) notatsiyasi. 01_schema.sql asosida
+hide circle
+hide methods
+skinparam nodesep 40
+skinparam ranksep 50
+skinparam class {
+ BackgroundColor #FFFFFF
+ HeaderBackgroundColor #D5E1EF
+ BorderColor #1F3A5F
+}
+entity toifa {
+ * toifa_id <<PK>>
+ --
+ * kod <<UQ>>
+ * nomi
+ * amaliy_soat
+ * narx
+}
+entity guruh {
+ * guruh_id <<PK>>
+ --
+ * nomi <<UQ>>
+ * toifa_id <<FK>>
+ * boshlanish
+ * tugash
+}
+entity foydalanuvchi {
+ * foydalanuvchi_id <<PK>>
+ --
+ * login <<UQ>>
+ * parol_xesh
+ * fio
+ * telefon <<UQ>>
+ * rol
+ * faol
+}
+entity oquvchi {
+ * oquvchi_id <<PK>>
+ --
+ * foydalanuvchi_id <<FK, UQ>>
+ * guruh_id <<FK>>
+ * tugilgan_sana
+ * qabul_sana
+}
+entity instruktor {
+ * instruktor_id <<PK>>
+ --
+ * foydalanuvchi_id <<FK, UQ>>
+ * guvohnoma_raqami <<UQ>>
+ * staj_yil
+}
+entity instruktor_toifa {
+ * instruktor_id <<PK, FK>>
+ * toifa_id <<PK, FK>>
+}
+entity ish_vaqti {
+ * ish_vaqti_id <<PK>>
+ --
+ * instruktor_id <<FK>>
+ * hafta_kuni
+ * boshlanish
+ * tugash
+}
+entity avtomobil {
+ * avtomobil_id <<PK>>
+ --
+ * davlat_raqami <<UQ>>
+ * model
+ * toifa_id <<FK>>
+ * uzatma
+ * holat
+}
+entity mashgulot {
+ * mashgulot_id <<PK>>
+ --
+ * oquvchi_id <<FK>>
+ * instruktor_id <<FK>>
+ * avtomobil_id <<FK>>
+ * boshlanish
+ * tugash
+ * holat
+ baho
+ izoh
+}
+entity tolov {
+ * tolov_id <<PK>>
+ --
+ * oquvchi_id <<FK>>
+ * kassir_id <<FK>>
+ * summa
+ * usul
+ * sana
+}
+entity xabarnoma {
+ * xabarnoma_id <<PK>>
+ --
+ * foydalanuvchi_id <<FK>>
+ mashgulot_id <<FK>>
+ * kanal
+ * matn
+ * yuborish_vaqti
+ * holat
+}
+entity kutish_royxati {
+ * kutish_id <<PK>>
+ --
+ * oquvchi_id <<FK>>
+ * sanadan
+ * sanagacha
+ * holat
+}
+entity audit_jurnali {
+ * audit_id <<PK>>
+ --
+ * foydalanuvchi_id <<FK>>
+ * amal
+ * obyekt
+ * vaqt
+}
+toifa ||--o{ guruh
+foydalanuvchi ||--o| oquvchi
+guruh ||--o{ oquvchi
+foydalanuvchi ||--o| instruktor
+instruktor ||--o{ instruktor_toifa
+toifa ||--o{ instruktor_toifa
+instruktor ||--o{ ish_vaqti
+toifa ||--o{ avtomobil
+oquvchi ||--o{ mashgulot
+instruktor ||--o{ mashgulot
+avtomobil ||--o{ mashgulot
+oquvchi ||--o{ tolov
+foydalanuvchi ||--o{ tolov
+foydalanuvchi ||--o{ xabarnoma
+mashgulot |o--o{ xabarnoma
+oquvchi ||--o{ kutish_royxati
+foydalanuvchi ||--o{ audit_jurnali
+@enduml
