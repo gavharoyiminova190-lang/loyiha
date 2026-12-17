@@ -1,0 +1,46 @@
+@startuml
+skinparam defaultFontName Liberation Sans
+skinparam defaultFontSize 13
+skinparam shadowing false
+skinparam ArrowColor #1F3A5F
+skinparam dpi 200
+skinparam nodesep 30
+skinparam roundcorner 6
+skinparam component {
+ BackgroundColor #EAF0F7
+ BorderColor #1F3A5F
+}
+skinparam packageBorderColor #1F3A5F
+skinparam databaseBackgroundColor #FFF4D6
+package "Frontend" {
+ [Veb-ilova / PWA\n(React)] as WEB
+}
+package "Backend (modulli monolit)" {
+ [API Gateway\n(Nginx)] as GW
+ [Autentifikatsiya\n(JWT, rollar)] as AUTH
+ [O‘quvchilar] as OQ
+ [Jadval] as JAD
+ [To‘lovlar] as TOL
+ [Hisobotlar] as HIS
+ [Xabarnoma\n(navbat, worker)] as XAB
+}
+database "PostgreSQL" as DB
+[Fayl ombori\n(S3 mos)] as FILE
+[SMS / push provayder] as SMS
+WEB --> GW : HTTPS, REST/JSON
+GW --> AUTH
+GW --> OQ
+GW --> JAD
+GW --> TOL
+GW --> HIS
+AUTH --> DB
+OQ --> DB
+JAD --> DB
+TOL --> DB
+HIS --> DB
+OQ --> FILE : hujjatlar
+HIS --> FILE : PDF, XLSX
+JAD --> XAB
+XAB --> DB
+XAB --> SMS : HTTPS
+@enduml
