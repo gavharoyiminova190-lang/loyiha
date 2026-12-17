@@ -80,6 +80,12 @@ print(len(xatolar), "ta xato misol")
 
 ---
 
+## 📋 Oqim: Kanban doskasi (mustaqil ta'lim)
+
+WIP limitli doska, oqim metrikalari, o'zbekcha qo'llanma, 6 ta topshiriq hisoboti va taqdimot — [`oqim/`](oqim/) papkasida.
+
+Jonli demo: https://gavharoyiminova190-lang.github.io/loyiha/oqim/
+
 ## 🎬 YouTube Video Manager
 
 YouTube API asosida videokontentni boshqarish platformasi (PHP + MySQL) — [`video/`](video/) papkasida.
