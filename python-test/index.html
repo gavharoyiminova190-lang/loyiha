@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Python test — oraliq nazorat</title>
+<meta name="claude:search" content="Python dasturlash bo‘yicha interaktiv test: har bir savolga 30 soniya vaqt beriladi, savollar va javob variantlari har safar aralashadi. Telefon va kompyuterda ishlaydi, oxirida natija va xato javoblar tahlili ko‘rsatiladi. Quiz, test, viktorina.">
+<style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--ink:#1d1b16;--mut:#6b6558;--line:#e2dccd;--acc:#2f5d50;--ok:#2e7d4f;--okbg:#e3f2e8;--bad:#b3261e;--badbg:#fbe6e4;--warn:#c27c0e;--code:#1f2421}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:680px;margin:0 auto;padding:16px 14px calc(24px + env(safe-area-inset-bottom))}
+h1{font-size:1.45rem;margin:.2em 0 .3em;letter-spacing:-.01em}
+.sub{color:var(--mut);margin:0 0 1.2em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.chip{flex:1 1 0;min-width:70px;padding:12px 8px;border:1.5px solid var(--line);background:#fff;border-radius:12px;font:inherit;font-weight:600;cursor:pointer;color:var(--ink)}
+.chip.on{border-color:var(--acc);background:var(--acc);color:#fff}
+.btn{display:block;width:100%;padding:15px;border:0;border-radius:12px;background:var(--acc);color:#fff;font:inherit;font-weight:700;font-size:1.05rem;cursor:pointer;margin-top:16px}
+.btn.sec{background:#fff;color:var(--acc);border:1.5px solid var(--acc)}
+.note{color:var(--mut);font-size:.9rem;margin-top:14px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;font-weight:600;color:var(--mut);font-size:.95rem}
+.timer{font-variant-numeric:tabular-nums;font-weight:800;font-size:1.15rem;color:var(--acc);min-width:3.2em;text-align:right}
+.timer.low{color:var(--bad)}
+.bar{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;background:var(--acc);width:100%;transition:width .2s linear}
+.bar i.low{background:var(--bad)}
+.qt{font-size:1.08rem;font-weight:600;margin:0 0 12px}
+pre{background:var(--code);color:#e8f0ea;padding:12px 14px;border-radius:10px;overflow-x:auto;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;margin:0 0 14px;white-space:pre}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;font:inherit;color:var(--ink);cursor:pointer;min-height:52px}
+.opt b{flex:0 0 1.6em;height:1.6em;border-radius:50%;background:var(--bg);display:inline-flex;align-items:center;justify-content:center;font-size:.85rem}
+.opt span{flex:1;word-break:break-word;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.95rem}
+.opt span.txt{font-family:inherit;font-size:1rem}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.fb{margin-top:12px;font-weight:700}
+.ans{margin-top:8px;padding:12px 14px;border-radius:10px;background:var(--okbg);border:1.5px solid var(--ok);font-weight:600;word-break:break-word}
+.ans code{font:15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}.fb.to{color:var(--warn)}
+.big{font-size:3rem;font-weight:800;margin:.1em 0;color:var(--acc)}
+.stats{display:flex;gap:8px;margin:10px 0 4px}
+.stats div{flex:1;background:var(--bg);border-radius:10px;padding:10px;text-align:center;font-size:.85rem;color:var(--mut)}
+.stats strong{display:block;font-size:1.3rem;color:var(--ink)}
+.rev{margin-top:18px}
+.rev h3{font-size:1rem;margin:0 0 8px}
+.ri{border-top:1px solid var(--line);padding:12px 0}
+.ri p{margin:0 0 6px}
+.ri .y{color:var(--bad)}.ri .c{color:var(--ok)}
+.hide{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#141613;--card:#1d201c;--ink:#ecebe6;--mut:#a39f94;--line:#33372f;--acc:#6fb39b;--okbg:#17301f;--badbg:#3a1a18;--ok:#6fcf97;--bad:#f28b82;--code:#0d0f0d}
+:root:not([data-theme=light]) .chip,:root:not([data-theme=light]) .opt{background:#22261f}:root:not([data-theme=light]) .btn.sec{background:transparent}:root:not([data-theme=light]) .btn{color:#0f1512}:root:not([data-theme=light]) .chip.on{color:#0f1512}}
+:root[data-theme=dark]{--bg:#141613;--card:#1d201c;--ink:#ecebe6;--mut:#a39f94;--line:#33372f;--acc:#6fb39b;--okbg:#17301f;--badbg:#3a1a18;--ok:#6fcf97;--bad:#f28b82;--code:#0d0f0d}
+:root[data-theme=dark] .chip,:root[data-theme=dark] .opt{background:#22261f}:root[data-theme=dark] .btn.sec{background:transparent}:root[data-theme=dark] .btn{color:#0f1512}:root[data-theme=dark] .chip.on{color:#0f1512}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<section id="start">
+  <h1>Python dasturlash — test</h1>
+  <p class="sub">Oraliq nazorat savollari asosida. Har bir savolga 30 soniya. Savollar va javob variantlari har safar aralashtiriladi.</p>
+  <div class="card">
+    <div style="font-weight:600;margin-bottom:10px">Nechta savol?</div>
+    <div class="row" id="counts"></div>
+    <button class="btn" id="go">Boshlash</button>
+    <div class="note" id="total"></div>
+  </div>
+</section>
+
+<section id="quiz" class="hide">
+  <div class="top"><span id="pos"></span><span>To‘g‘ri: <span id="sc">0</span></span><span class="timer" id="tm">30</span></div>
+  <div class="bar"><i id="bar"></i></div>
+  <div class="card">
+    <p class="qt" id="qt"></p>
+    <pre id="code" class="hide"></pre>
+    <div class="opts" id="opts"></div>
+    <div class="fb" id="fb"></div>
+    <div class="ans hide" id="ans"></div>
+    <button class="btn hide" id="next">Keyingi savol</button>
+  </div>
+</section>
+
+<section id="end" class="hide">
+  <div class="card">
+    <div style="color:var(--mut);font-weight:600">Natija</div>
+    <div class="big" id="pct"></div>
+    <div class="stats">
+      <div><strong id="sOk"></strong>to‘g‘ri</div>
+      <div><strong id="sBad"></strong>xato</div>
+      <div><strong id="sTo"></strong>vaqt tugadi</div>
+    </div>
+    <button class="btn" id="again">Qaytadan ishlash</button>
+    <button class="btn sec" id="home">Savollar sonini o‘zgartirish</button>
+    <div class="rev" id="rev"></div>
+  </div>
+</section>
+
+</div>
+<script>
+const QS = [{"q": "Python o‘rnatilganidan so‘ng terminalda faol interpretator versiyasini qanday tekshirish mumkin? Tizimda buyruq nomi python deb oling.", "c": null, "o": ["python --version", "python --path", "python --ide", "python --install"]}, {"q": "Kodda ajratgich va satr oxiri hisobga olinsa, qanday natija chiqadi?", "c": "print('A', 'B', sep='-', end='!')\nprint('C')", "o": ["A-B!C", "A B!C", "A-B! C", "A-B-C!"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "s = 0\nfor i in range(1, 6):\n    if i % 2 == 0:\n        continue\n    s += i\nprint(s)", "o": ["9", "4", "6", "15"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "print(int(float('3.9')) + 2)", "o": ["5", "ValueError", "6", "5.9"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "d = {'a': 2, 'b': 5}\nd['a'] += d.get('c', 3)\nprint(d['a'], 'c' in d)", "o": ["5 False", "7 False", "2 False", "5 True"]}, {"q": "random.randint(2, 5) qaysi qiymatlardan birini qaytarishi mumkin?", "c": null, "o": ["2, 3, 4 yoki 5", "3, 4 yoki 5", "3 yoki 4", "2, 3 yoki 4"]}, {"q": "Mavjud matnli fayl mazmunini saqlab, oxiriga yangi satr qo‘shish uchun open() funksiyasida qaysi rejim tanlanadi?", "c": null, "o": ["'a'", "'w'", "'x'", "'r'"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "def yasash(n):\n    return lambda x: x * n\n\na, b = yasash(2), yasash(3)\nprint(a(4) + b(1))", "o": ["11", "15", "10", "14"]}, {"q": "Standart csv.reader o‘qigan CSV faylning birinchi qatori 17,Ali bo‘lsa, print(next(reader)) qanday natija beradi? Standart sozlamalar ishlatilgan.", "c": null, "o": ["['17', 'Ali']", "[17, 'Ali']", "('17', 'Ali')", "{'17': 'Ali'}"]}, {"q": "Mahalliy faylni Fernet.encrypt() uchun baytlar ko‘rinishida o‘qishning to‘g‘ri usuli qaysi? Path import qilingan deb oling.", "c": null, "o": ["Path('fayl.txt').read_bytes()", "Path('fayl.txt').write_bytes(b'')", "Path('fayl.txt').read_text(encoding='utf-8')", "Path('fayl.txt').name"]}, {"q": "O‘zgaruvchi nomi sifatida qaysi yozuv sintaktik jihatdan to‘g‘ri?", "c": null, "o": ["talaba2", "class", "2talaba", "talaba-2"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "print(17 // 5, 17 % 5, 17 / 5)", "o": ["3 2 3.4", "3.4 2 3", "2 3 3.4", "3 5 3.4"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "n = 14\nqadam = 0\nwhile n > 2:\n    n //= 2\n    qadam += 1\nprint(qadam)", "o": ["3", "7", "4", "2"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "x = 10\ndef hisob(x):\n    x += 3\n    return x\nprint(hisob(x), x)", "o": ["13 10", "13 13", "10 10", "10 13"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "a = [2, 4]\nb = (3, 5)\na.append(b[0])\nprint(a)", "o": ["[2, 4, 3]", "[2, 4, 5]", "[2, 4, (3, 5)]", "[2, 3, 4]"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "x = 3.5\nprint(f'{x:06.2f}')", "o": ["003.50", "0003.5", "03.50", "3.5000"]}, {"q": "Kod xatosiz bajarildi. with blokidan keyin qanday natija chiqadi?", "c": "with open('izoh.txt', 'w', encoding='utf-8') as f:\n    f.write('Salom')\nprint(f.closed)", "o": ["True", "False", "NameError", "None"]}, {"q": "Quyidagi ta’rif uchun qaysi chaqiruv a=2, b=4, c=6 va d=8 qiymatlarini to‘g‘ri uzatadi?", "c": "def f(a, b=3, *, c=5, d):\n    print(a, b, c, d)", "o": ["f(2, 4, d=8, c=6)", "f(2, 4, b=4, c=6, d=8)", "f(2, 4, 6, 8)", "f(2, b=4, c=6)"]}, {"q": "z — o‘qish uchun ochilgan ZipFile obyekti. Arxiv ichidagi a.txt faylini natija katalogiga chiqarish uchun qaysi ifoda to‘g‘ri?", "c": null, "o": ["z.extract('a.txt', path='natija')", "z.read('a.txt', path='natija')", "z.write('a.txt', 'natija')", "z.extractall('a.txt', 'natija')"]}, {"q": "Server JSON obyekt yoki massiv yubordi. response obyektidan Python qiymatini olish uchun qaysi ifoda ishlatiladi?", "c": null, "o": ["response.json()", "response.text", "response.content", "response.status_code"]}, {"q": "Agar butun sonni saqlash maqsad qilingan bo‘lsa, qaysi satr aynan int turidagi qiymat yaratadi?", "c": null, "o": ["n = 12", "n = True", "n = 12.0", "n = '12'"]}, {"q": "Foydalanuvchi 12 kiritdi. Kod ekranga nima chiqaradi?", "c": "n = input()\nprint(n + '3')", "o": ["123", "36", "TypeError", "15"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "def yoz(ism, yosh=20):\n    print(ism, yosh)\n\nyoz(yosh=22, ism='Ali')", "o": ["Ali 22", "TypeError", "Ali 20", "22 Ali"]}, {"q": "Kod bajarilganda qaysi istisno yuz beradi?", "c": "x = 7\ndef f():\n    x = x + 1\n    return x\nprint(f())", "o": ["UnboundLocalError", "ValueError", "AttributeError", "TypeError"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(len(a & b), len(a | b))", "o": ["2 4", "2 6", "1 4", "4 2"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "from math import sqrt as ildiz\nprint(ildiz(81))", "o": ["9.0", "81.0", "9", "NameError"]}, {"q": "Matnli faylda tagma-tag 10, 20, 30 sonlari alohida satrlarda yozilgan. Kod bajarilganda nima chiqadi?", "c": "with open('sonlar.txt', encoding='utf-8') as f:\n    a = int(f.readline())\n    b = sum(int(s) for s in f)\nprint(a, b)", "o": ["10 50", "20 30", "10 60", "10 30"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "a, b, c = 2, 0, 4\nprint(a < c or b > 1 and not a)", "o": ["True", "False", "0", "4"]}, {"q": "Ma’lumotlar CSV fayliga yozilmoqda. csv.writer obyektining bitta satr yozadigan metodi qaysi?", "c": null, "o": ["writerow()", "writerows()", "write()", "writeline()"]}, {"q": "Qaysi chaqiruv POST so‘rovi tanasiga JSON obyektini yuboradi va Requests orqali mos Content-Type sarlavhasini qo‘yadi?", "c": null, "o": ["requests.post(url, json={'ball': 80})", "requests.post(url, headers={'ball': '80'})", "requests.post(url, data={'ball': 80})", "requests.post(url, params={'ball': 80})"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "x = 10 # 20\nprint(x)", "o": ["10", "30", "SyntaxError", "20"]}, {"q": "50 va 70 ball ham chegara sifatida kiradigan oraliqni qaysi shart tekshiradi?", "c": null, "o": ["50 <= ball <= 70", "ball <= 50 or ball >= 70", "50 <= ball < 70", "50 < ball <= 70"]}, {"q": "Kod bajarilganda ekranga qanday sonlar chiqadi?", "c": "for i in range(1, 7):\n    if i * i > 10:\n        break\n    print(i, end=' ')", "o": ["1 2 3", "4 5 6", "1 2", "1 2 3 4"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "def bajar(fun, x):\n    return fun(x)\n\nprint(bajar(abs, -7))", "o": ["7", "None", "-7", "TypeError"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "class Hisob:\n    def __init__(self, ball):\n        self.ball = ball\n\nprint(Hisob(12).ball)", "o": ["12", "AttributeError", "None", "ball"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "s = ' PyThOn '\nprint(s.strip().lower().replace('o', '0'))", "o": ["pyth0n", "Pyth0n", "pythON", "python"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "from datetime import date\na = date(2026, 3, 1)\nb = date(2026, 2, 27)\nprint((a - b).days)", "o": ["2", "3", "1", "28"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "amal = lambda x, y=3: x * y\nprint(amal(4))", "o": ["12", "4", "TypeError", "7"]}, {"q": "CSV fayli ism,ball sarlavhasi bilan boshlanadi. Keyingi qator Ali,88. Qaysi ifoda csv.DictReader orqali birinchi ma’lumot satrining ballini butun son qilib oladi?", "c": null, "o": ["int(next(reader)['ball'])", "int(next(reader)['Ball'])", "int(next(reader)[1])", "next(reader)['ball']"]}, {"q": "GET so‘rovida q=python qidiruv parametrini URL so‘rov qismiga qo‘shish uchun qaysi chaqiruv ishlatiladi?", "c": null, "o": ["requests.get(url, params={'q': 'python'})", "requests.get(url, json={'q': 'python'})", "requests.get(url, headers={'q': 'python'})", "requests.get(url, data={'q': 'python'})"]}, {"q": "CSV faylning birinchi satri ism,ball,guruh, keyingi satri esa Ali,88. Standart csv.DictReader yordamida olingan birinchi yozuvdagi row['guruh'] qiymati nima?", "c": null, "o": ["None", "Lug‘atda guruh kaliti yo‘q va KeyError yuz beradi.", "0", "Bo‘sh satr \"\""]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "class Nuqta:\n    def __init__(self, x, y):\n        self.x, self.y = x, y\n\nmatch Nuqta(0, 5):\n    case Nuqta(x=0, y=y) if y > 0:\n        print('Y', y)\n    case Nuqta(x=x, y=0):\n        print('X', x)\n    case _:\n        print('0')", "o": ["Y 5", "TypeError", "0", "X 5"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "match ('ok', 7):\n    case ('ok', n):\n        print(n + 1)\n    case _:\n        print(0)", "o": ["8", "7", "TypeError", "0"]}, {"q": "Quyidagi kod uchun to‘g‘ri natijani belgilang.", "c": "x = 'ball # 1'  # ball = 2\ny = x\nx = 'ball # 3'\nprint(y)", "o": ["ball # 1", "ball", "ball = 2", "ball # 3"]}, {"q": "Nuqtali vergul bilan ajratilgan CSV satrlarini to‘g‘ri ustunlarga bo‘lish uchun csv.reader ga qaysi parametr uzatiladi?", "c": null, "o": ["delimiter=';'", "quotechar=';'", "lineterminator=';'", "sep=';'"]}, {"q": "Fayl avval Fernet bilan K1 kaliti yordamida shifrlangan. Token o‘zgarmagan. Dastur keyingi ishga tushishda yangi va K1 dan farqli K2 kalitni yaratib, shu tokenni ochishga urindi. Nima yuz beradi?", "c": null, "o": ["InvalidToken istisnosi yuz beradi.", "Asl ma’lumot o‘rniga bo‘sh bytes qaytadi.", "Token ichidagi kalit olinadi va asl ma’lumot ochiladi.", "Faqat kalitlar uzunligi har xil bo‘lsa istisno yuz beradi."]}, {"q": "Kod standart Python skripti sifatida ishga tushirilsa, nima yuz beradi?", "c": "print('Boshlanish')\n    x = 7\ny = x\nprint(y)", "o": ["IndentationError yuz beradi va skriptdagi print satrlari bajarilmaydi.", "Avval Boshlanish chiqadi, so‘ng NameError yuz beradi.", "Avval Boshlanish chiqadi, so‘ng IndentationError yuz beradi.", "Boshlanish va 7 alohida satrlarda chiqadi."]}, {"q": "Foydalanuvchi 0 kiritdi. Kod qanday natija beradi?", "c": "n = int(input())\nif n != 0 and 24 // n > 3:\n    print('A')\nelif n == 0:\n    print('B')\nelse:\n    print('C')", "o": ["B", "A", "C", "ZeroDivisionError"]}, {"q": "Ayni bir Tkinter oynasining bevosita ichida bitta vidjet pack(), ikkinchisi grid() bilan joylashtirilgan. Ikkalasini bir oynada saqlab, joylashuv xatosini qaysi yechim bartaraf etadi?", "c": null, "o": ["Oyna ichiga bitta Frame’ni pack() bilan joylab, ikkala vidjetni shu Frame ichida grid() bilan joylashtirish.", "Har ikki vidjetda alohida row va column qiymatlarini tanlash.", "Avval grid(), keyin pack() chaqirish tartibiga o‘tish.", "Ikkala vidjet joylashtirilgandan keyin mainloop() ni qayta chaqirish."]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "def yoz(n, qadam=2):\n    while n > 0:\n        if n % 3 == 0:\n            break\n        print(n, end=' ')\n        n -= qadam\n\nyoz(8)\nyoz(7, qadam=3)", "o": ["8 7 4 1", "8 6 7 4 1", "8 7 4", "8 7"]}, {"q": "ZIP ochilgan va hisobot.txt fayli mavjud. Qaysi chaqiruv uni arxiv ichida natija/2026.txt nomi bilan yozadi?", "c": null, "o": ["z.write('hisobot.txt', arcname='natija/2026.txt')", "z.write('natija/2026.txt', arcname='hisobot.txt')", "z.writestr('hisobot.txt', 'natija/2026.txt')", "z.write('hisobot.txt')"]}, {"q": "ball butun son deb oling. Qaysi shart faqat 0–100 oralig‘idagi 70 yoki undan yuqori ballarni, shuningdek imtiyozi borlarning 60–69 ballarini qabul qiladi?", "c": null, "o": ["70 <= ball <= 100 or (imtiyoz and 60 <= ball < 70)", "70 <= ball <= 100 and (imtiyoz or 60 <= ball < 70)", "ball >= 70 or (imtiyoz and 60 <= ball < 70)", "60 <= ball <= 100 and imtiyoz"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "def yoz(a, b, *, qadam=2):\n    for i in range(a, b, qadam):\n        print(i, end=' ')\n\nyoz(b=8, a=1, qadam=3)", "o": ["1 4 7", "1 3 5 7", "TypeError", "1 4"]}, {"q": "Mavjud ZIP arxiviga yangi nomdagi fayl qo‘shish, eski yozuvlarni saqlash va yangi fayl uchun DEFLATE siqishni tanlash kerak. Qaysi ochish usuli mos? ZipFile va ZIP_DEFLATED import qilingan.", "c": null, "o": ["ZipFile('ish.zip', 'a', compression=ZIP_DEFLATED)", "ZipFile('ish.zip', 'w', compression=ZIP_DEFLATED)", "ZipFile('ish.zip', 'r', compression=ZIP_DEFLATED)", "ZipFile('ish.zip', 'x', compression=ZIP_DEFLATED)"]}, {"q": "Quyidagi CSV qatori standart csv.reader orqali o‘qiladi. print(len(row), row[1]) nima chiqaradi?", "c": "7,\"Farg‘ona, O‘zbekiston\",8", "o": ["3 Farg‘ona, O‘zbekiston", "4 Farg‘ona", "4 \"Farg‘ona", "3 \"Farg‘ona, O‘zbekiston\""]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "def f(n):\n    if n > 0:\n        return n\n    return\n\nprint(f(4), f(0) is None, f(-2) == 0)", "o": ["4 True False", "4 True True", "4 False True", "4 False False"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "d = {'ball': 'x'}\ntry:\n    print(int(d['ball']))\nexcept KeyError:\n    print('A')\nexcept ValueError:\n    print('B')\nfinally:\n    print('C')", "o": ["B, keyingi satrda C", "Faqat B", "A, keyingi satrda C", "Faqat C"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "s = 0\nfor i in range(1, 4):\n    for j in range(1, 4):\n        if i == j:\n            continue\n        if i + j > 4:\n            break\n        s += i * j\nprint(s)", "o": ["10", "12", "8", "15"]}, {"q": "Kod bajarilganda ekranga nima chiqadi?", "c": "a = None\nb = a\na = False\nprint(type(a).__name__, type(b).__name__, b)", "o": ["bool NoneType None", "NoneType NoneType None", "bool bool False", "bool NoneType False"]}, {"q": "IDE terminalida python --version kerakli versiyani ko‘rsatdi, ammo Run orqali ishga tushirilgan skriptdagi sys.executable boshqa interpretator yo‘lini chiqardi. Run uchun kerakli Pythonni tanlashning bevosita usuli qaysi?", "c": null, "o": ["IDE loyihasi yoki Run konfiguratsiyasida kerakli interpretatorni tanlash.", "Skriptning birinchi satriga Python versiyasini izoh sifatida yozish.", "Terminalda python --version buyrug‘ini takroran bajarish.", "Skriptning .py kengaytmasini .txt ga almashtirish."]}, {"q": "ZIP ichidagi hisobot.csv UTF-8 kodlashda saqlangan. z — ochiq ZipFile obyekti. Qaysi ifoda csv.reader ga dekodlangan matn oqimini uzatadi? TextIOWrapper import qilingan deb oling.", "c": null, "o": ["csv.reader(TextIOWrapper(z.open('hisobot.csv'), encoding='utf-8', newline=''))", "csv.reader(z.read('hisobot.csv'))", "csv.reader(z.open('hisobot.csv'))", "csv.reader(z.read('hisobot.csv', 'utf-8'))"]}, {"q": "kalit — yaroqli Fernet kaliti, xabar esa bytes turida. Shifrlangan tokenni qaysi ifoda hosil qiladi?", "c": null, "o": ["Fernet(kalit).encrypt(xabar)", "Fernet(xabar).encrypt(kalit)", "Fernet(kalit).decrypt(xabar)", "Fernet.generate_key()"]}, {"q": "Klass va obyekt haqidagi qaysi izoh to‘g‘ri?", "c": "class Kitob:\n    pass\n\nk = Kitob()", "o": ["Kitob — klass, k — shu klassning obyekti.", "Kitob va k — aynan bir obyekt.", "k — Kitob klassidan meros oluvchi yangi klass.", "Kitob — obyekt, k — klass."]}, {"q": "Kirish maydonidagi matn o‘zgarganidan so‘ng tugma bosiladi. Qaysi variant har bosishda maydonning ayni paytdagi qiymatini saqlash funksiyasiga uzatadi? maydon — Entry vidjeti.", "c": null, "o": ["command=lambda: saqla(maydon.get())", "command=lambda: saqla(maydon.get)", "command=saqla(maydon.get())", "command=lambda: saqla(maydon)"]}];
+const TIME = 30, L = ['A','B','C','D'];
+const $ = id => document.getElementById(id);
+let n = 20, set = [], i = 0, score = 0, timed = 0, log = [], t0 = 0, raf = 0, locked = false;
+
+function shuffle(a){a=a.slice();for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a}
+const looksCode = s => /[()\[\]{}='_.]|^\d[\d ]*$|^\S+$/.test(s) && s.length < 90;
+
+const counts = [10,20,30,QS.length];
+counts.forEach(c=>{const b=document.createElement('button');b.className='chip'+(c===n?' on':'');b.textContent=c===QS.length?'Hammasi ('+c+')':c;b.onclick=()=>{n=c;[...$('counts').children].forEach(x=>x.classList.remove('on'));b.classList.add('on')};$('counts').appendChild(b)});
+$('total').textContent = 'Jami savollar bazasi: ' + QS.length + ' ta. Vaqt tugasa, javob xato hisoblanadi.';
+
+function show(id){['start','quiz','end'].forEach(s=>$(s).classList.toggle('hide',s!==id));window.scrollTo(0,0)}
+
+function begin(){
+  set = shuffle(QS).slice(0,n).map(q=>({q:q.q,c:q.c,right:q.o[0],o:shuffle(q.o)}));
+  i=0;score=0;timed=0;log=[];$('sc').textContent=0;show('quiz');render();
+}
+
+function render(){
+  const q=set[i]; locked=false;
+  $('pos').textContent=(i+1)+' / '+set.length;
+  $('qt').textContent=q.q;
+  $('code').classList.toggle('hide',!q.c); $('code').textContent=q.c||'';
+  $('fb').textContent='';$('fb').className='fb';$('ans').classList.add('hide');$('next').classList.add('hide');
+  const box=$('opts');box.innerHTML='';
+  q.o.forEach((o,k)=>{const b=document.createElement('button');b.className='opt';
+    const l=document.createElement('b');l.textContent=L[k];
+    const s=document.createElement('span');s.textContent=o;if(!looksCode(o))s.className='txt';
+    b.append(l,s);b.onclick=()=>pick(k);box.appendChild(b)});
+  t0=performance.now();cancelAnimationFrame(raf);tick();
+}
+
+function tick(){
+  const left=Math.max(0,TIME-(performance.now()-t0)/1000);
+  $('tm').textContent=Math.ceil(left);
+  const low=left<=10;$('tm').classList.toggle('low',low);$('bar').classList.toggle('low',low);
+  $('bar').style.width=(left/TIME*100)+'%';
+  if(left<=0){pick(-1);return}
+  raf=requestAnimationFrame(tick);
+}
+
+function pick(k){
+  if(locked)return;locked=true;cancelAnimationFrame(raf);
+  const q=set[i],btns=[...$('opts').children];
+  btns.forEach((b,j)=>{b.disabled=true;if(q.o[j]===q.right)b.classList.add('ok')});
+  const fb=$('fb');
+  if(k<0){timed++;fb.textContent='Vaqt tugadi!';fb.classList.add('to');log.push({q,you:null})}
+  else if(q.o[k]===q.right){score++;$('sc').textContent=score;fb.textContent='To‘g‘ri!';fb.classList.add('ok')}
+  else{btns[k].classList.add('bad');fb.textContent='Xato.';fb.classList.add('bad');log.push({q,you:q.o[k]})}
+  const an=$('ans');an.textContent='To‘g‘ri javob: ';const cd=document.createElement('code');cd.textContent=q.right;an.appendChild(cd);an.classList.remove('hide');
+  $('next').textContent=i===set.length-1?'Natijani ko‘rish':'Keyingi savol';
+  $('next').classList.remove('hide');$('next').focus({preventScroll:true});
+}
+
+$('next').onclick=()=>{i++; if(i<set.length)render(); else finish()};
+
+function finish(){
+  show('end');
+  $('pct').textContent=Math.round(score/set.length*100)+'%';
+  $('sOk').textContent=score;$('sBad').textContent=set.length-score-timed;$('sTo').textContent=timed;
+  const r=$('rev');r.innerHTML='';
+  if(!log.length){r.innerHTML='<h3>Barcha javoblar to‘g‘ri. Ajoyib!</h3>';return}
+  const h=document.createElement('h3');h.textContent='Xato yoki vaqti tugagan savollar ('+log.length+')';r.appendChild(h);
+  log.forEach(({q,you})=>{const d=document.createElement('div');d.className='ri';
+    const p=document.createElement('p');p.style.fontWeight='600';p.textContent=q.q;d.appendChild(p);
+    if(q.c){const pr=document.createElement('pre');pr.textContent=q.c;d.appendChild(pr)}
+    const y=document.createElement('p');y.className='y';y.textContent='Sizning javobingiz: '+(you===null?'— (vaqt tugadi)':you);d.appendChild(y);
+    const c=document.createElement('p');c.className='c';c.textContent='To‘g‘ri javob: '+q.right;d.appendChild(c);
+    r.appendChild(d)});
+}
+
+$('go').onclick=begin;$('again').onclick=begin;$('home').onclick=()=>show('start');
+</script>
+</body>
+</html>
